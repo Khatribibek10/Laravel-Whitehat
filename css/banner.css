@@ -8,7 +8,6 @@
     background-image: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.5)), url("../assets/images/banner.jpg");
     background-repeat: no-repeat;
     background-size: cover;
-    background-color: black;
 }
 
 .banner-section:before {

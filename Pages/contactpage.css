@@ -40,19 +40,13 @@ body{
 }
 /* delete this */
 
-.contact-form{
-    padding: 500px;
+
+
+form .submit-button{
+    width: 100%;
 }
 
-.container{
-    margin-bottom: 0;
-    padding-bottom: 0;
-}
 
-form input{
-    background-color: red;
-
-}
 
 
 
@@ -82,12 +76,16 @@ form input{
     .banner-content h3{
         font-size: 1em;
                 
-    }
-   
+    } 
     
     .banner-content p{
         font-size: 0.9em;
         padding: 30px;
+    }
+
+    form .submit-button{
+        width: 30%;
+        float: right;
     }
     
 
