@@ -5,6 +5,7 @@
                     <p class="welcome-text">Welcome To WhiteHat</p>
                     <h4 class="text-justify mb-3">ABOUT US</h4>
                     <p class="text-justify mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, saepe aspernatur doloribus optio eum earum, temporibus animi deleniti nihil quia fuga ipsam voluptas molestias inventore neque aperiam nemo ex consequuntur! Lorem ipsum
+                        dolor sit amet consectetur adipisicing elit. Perferendis excepturi harum fugiat ad consequuntur distinctio quasi illum obcaecati doloribus ex fuga, voluptatum quibusdam adipisci asperiores itaque deleniti, esse, voluptatibus dignissimos.Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, saepe aspernatur doloribus optio eum earum, temporibus animi deleniti nihil quia fuga ipsam voluptas molestias inventore neque aperiam nemo ex consequuntur! Lorem ipsum
                         dolor sit amet consectetur adipisicing elit. Perferendis excepturi harum fugiat ad consequuntur distinctio quasi illum obcaecati doloribus ex fuga, voluptatum quibusdam adipisci asperiores itaque deleniti, esse, voluptatibus dignissimos.</p>
                         <div class="d-grid gap-2 col-md-6 col-5  mx-auto mt-4">
                     <button type="button" class="btn btn-dark">Know more about us</button>

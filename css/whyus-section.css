@@ -12,6 +12,7 @@
     grid-template-columns: auto auto;
     gap: 30px;
     padding: 20px;
+    margin-left: -100px;
 }
 
 .container-fluid {
@@ -22,7 +23,7 @@
 }
 
 .whyus-image img {
-    margin-top: 20px;
+    margin-top: 40px;
     width: 80%;
     height: 90%;
 }
@@ -38,8 +39,7 @@
 
 .heading .h4 {
     font-weight: 400;
-    font-size: 1.3rem;
-    font-family: poppins;
+    font-size: 1.2em;
     position: absolute;
     top: 0;
     right: 0;
@@ -47,7 +47,7 @@
 
 .heading .h2 {
     font-weight: 500;
-    font-size: 1.6rem;
+    font-size: 1.5em;
     font-family: Vollkorn;
     margin-top: 50px;
     position: absolute;
@@ -68,12 +68,12 @@
     font-family: poppins;
     text-align: justify;
     font-weight: 300;
-    font-size: 1.3rem;
+    font-size: 1em;
     margin-top: 50px;
 }
 
 .whyus-logo {
-    margin-top: 20px;
+    margin-top: 40px;
     height: 100px;
     width: 100px;
     border-radius: 50%;
@@ -102,8 +102,8 @@
         width: 70px;
     }
     .whyus-logo i {
-        top: 15%;
-        left: 15%;
+        top: 20%;
+        left: 23%;
         font-size: 2.4rem;
     }
 }
