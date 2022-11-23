@@ -52,7 +52,7 @@
 }
 
 .vertical {
-    border-left: 6px solid black;
+    border-left: 4px solid black;
     height: 600px;
     position: absolute;
     left: 50%;

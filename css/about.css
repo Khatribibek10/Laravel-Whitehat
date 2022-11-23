@@ -4,29 +4,30 @@
     align-items: center;
     margin-bottom: 40px;
 }
-
-.row .about-paragraph {
-    padding-right: 80px;
-}
-
 .about-paragraph p {
     text-align: justify;
 }
 
-@media only screen and (max-width: 1400px) {
-    .about-image {
-        margin-top: 50px;
-    }
-}
-
 @media only screen and (max-width: 1210px) {
     .about-image {
-        margin-top: 90px;
+        margin-top: 60px;
     }
 }
 
 @media screen and (max-width: 1014px) {
     .about-image {
         text-align: center;
+        margin-top: 85px;
     }
+}
+@media screen and (max-width: 768px) {
+.about-paragraph .welcome-text{
+    text-align: center;
+}
+.about-paragraph p, h4{
+    text-align: center;
+}
+.about-paragraph button{
+    text-align: center;
+}
 }
