@@ -4,13 +4,18 @@ img {
 }
 
 .team-container {
-    max-width: 100%;
+    max-width: 92%;
     margin: auto;
 }
 
 .team-row {
     display: flex;
     flex-wrap: wrap;
+}
+
+.btn-container {
+    text-align: right;
+    padding-right: 20px;
 }
 
 
@@ -110,6 +115,7 @@ img {
         background-color: #ffffff;
         padding: 0 15px;
     }
+
     .team-section .card-info {
         position: relative;
         visibility: visible;
@@ -117,16 +123,20 @@ img {
         bottom: auto;
         left: auto;
     }
+
     .team-section .card-img {
         margin: 30px auto 10px;
         box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
     }
+
     .team-section .team-card:hover .card-img {
         box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     }
+
     .team-section .card-info::before {
         content: none;
     }
+
     .team-section .card-info {
         padding: 20px 0 30px;
     }

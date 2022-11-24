@@ -1,4 +1,6 @@
 <!-- Footer -->
+
+
 <div class="row justify-content-evenly bg-black pt-4">
 
     <div class="col-md-2 col-10">
@@ -83,10 +85,17 @@
 </div>
 <!-- Footer End -->
 
+ <!-- javascript jquery and bootstrap cdn  -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
     crossorigin="anonymous"></script>
+ <!-- javascript jquery and bootstrap cdn ends  -->
+
 <!-- Swiper JS -->
 <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
 <!-- Client Testinomial Slider Script -->

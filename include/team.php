@@ -7,7 +7,7 @@
         <div class="team-row">
             <!-- card start -->
             <?php
-            $sql_team_members = "SELECT * FROM team_members";
+            $sql_team_members = "SELECT * FROM team_members LIMIT 3";
             $stmt_team_members = $conn->prepare($sql_team_members);
             $stmt_team_members->execute();
             $data_Count = $stmt_team_members->rowCount();
@@ -61,6 +61,10 @@
 
 
         </div>
+        <div class="btn-container">
+            <a href="teampage.php" class="text-decoration-none"><button class="btn-see mb-4">View All</button></a>
+        </div>
+
     </div>
 </section>
 <!--Team Section End-->

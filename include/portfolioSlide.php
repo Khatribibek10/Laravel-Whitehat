@@ -19,7 +19,7 @@
             ?>
 
             <div class="swiper-slide"><img src="upload/portfolio/<?php echo $row_portfolio['portfolio_logo'] ?>"
-                    alt="<?php echo $row_portfolio['portfolio_name'] ?>" width="85px"></div>
+                    alt="<?php echo $row_portfolio['portfolio_name'] ?>" width="85px" height="auto"></div>
 
 
             <?php }
