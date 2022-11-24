@@ -49,5 +49,5 @@
     <?php include 'include/team.php'; ?>
     <?php include 'include/project.php'; ?>
     <?php include 'include/testinomial.php'; ?>
-    <?php include 'include/sponsorSlide.php'; ?>
+    <?php include 'include/portfolioSlide.php'; ?>
     <?php include 'include/footer.php'; ?>

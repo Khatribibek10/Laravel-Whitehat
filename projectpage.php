@@ -38,7 +38,7 @@
 <?php include 'include/navbar.php'; ?>
 <?php include 'include/pagesBanner.php'; ?>
     <!-- Sponsor Slider-->
-    <?php include 'include/sponsorSlide.php'; ?>
+    <?php include 'include/portfolioSlide.php'; ?>
     <!--End of Sponsor SLide -->
     <section id="project-section" style="background:#f0f0f0;">
         <div class="project-container mb-5" style="width: 1320px;">
