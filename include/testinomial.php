@@ -9,7 +9,7 @@
                 <div class="swiper-slide">
                     <div class="testinomialBox">
                         <img src="quote.png" class="quote" style="width: 100px;">
-                        <div class="content">
+                        <div class="content d-flex justify-content-between flex-column">
                             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
                             <div class="details">
                                 <div class="imgBx">
