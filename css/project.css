@@ -27,7 +27,7 @@ body {
 }
 
 .image {
-    background: #50a7ff;
+    background: #f0f0f0;
     position: relative;
     flex: 1;
     width: 400px;
@@ -175,6 +175,9 @@ body {
     }
     .btn-container {
         text-align: center;
+    }
+    .project-row .cards-project {
+        width: 35%;
     }
 }
 

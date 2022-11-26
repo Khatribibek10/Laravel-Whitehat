@@ -1,28 +1,21 @@
 /*Banner*/
 
-.about-banner {
-    position: relative;
-    width: 100%;
-    height: 50vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
+.pages-banner {}
 
-.banner-content {
+.pagesbanner-content {
     position: relative;
     max-width: 900px;
     text-align: center;
 }
 
-.banner-content h3 {
+.pagesbanner-content h3 {
     margin: 0;
     padding: 20px;
     color: #ffffff;
     font-size: 4em;
 }
 
-.banner-content p {
+.pagesbanner-content p {
     color: #ffffff;
     font-size: 1.5em;
     padding: 0 50px;

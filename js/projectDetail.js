@@ -1,44 +1,29 @@
-const images = document.querySelectorAll('.image');
+//selecting ul
+const gallery = document.querySelector(".gallery");
 
-// popup
+//select imagbox
+const itemboxes = document.querySelectorAll(".itembox");
+console.log(itemboxes);
 
-const popup = document.querySelector('.popup');
-const closeBtn = document.querySelector('.close-btn');
-const imageName = document.querySelector('.image-name');
-const largeImage = document.querySelector('.large-image');
-const imageIndex = document.querySelector('.index');
-const leftArrow = document.querySelector('.left-arrow');
-const rightArrow = document.querySelector('.right-arrow');
+gallery.addEventListener("click", (e) => {
+    console.log(e);
 
-let index = 0; // will track our current image;
+    if (e.target.classList.contains("filter")) {
+        gallery.querySelector(".active").classList.remove("active");
 
-images.forEach((item, i) => {
-    item.addEventListener('click', () => {
-        updateImage(i);
-        popup.classList.toggle('active');
-    })
-})
+        e.target.classList.add("active");
 
-const updateImage = (i) => {
-    let path = `tree.jpg`;
-    largeImage.src = path;
-    imageName.innerHTML = path;
-    imageIndex.innerHTML = `0${i+1}`;
-    index = i;
-}
+        const filterValue = e.target.getAttribute("data-filter");
+        console.log(filterValue);
 
-closeBtn.addEventListener('click', () => {
-    popup.classList.toggle('active');
-})
+        itemboxes.forEach((item) => {
+            if (item.classList.contains(filterValue) || filterValue === "all") {
+                item.classList.add("show");
 
-leftArrow.addEventListener('click', () => {
-    if(index > 0){
-        updateImage(index - 1);
+                item.classList.remove("hide");
+            } else {
+                item.classList.add("hide");
+            }
+        });
     }
-})
-
-rightArrow.addEventListener('click', () => {
-    if(index < images.length - 1){
-        updateImage(index + 1);
-    }
-})
+});

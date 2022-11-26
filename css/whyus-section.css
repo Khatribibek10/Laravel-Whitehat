@@ -20,7 +20,6 @@
     width: 90% !important;
     margin-top: 30px;
     margin-bottom: 30px;
-
 }
 
 .whyus-image img {
@@ -74,7 +73,7 @@
 }
 
 .whyus-logo {
-    margin-top: 40px;
+    margin-top: 10%;
     height: 100px;
     width: 100px;
     border-radius: 50%;
@@ -113,25 +112,22 @@
     .container-fluid {
         display: inline-block;
     }
-    .grid-container{
+    .grid-container {
         margin-left: 0;
     }
-.heading{
-            
+    .heading {
         text-align: center;
-            }
+    }
     .whyus-image {
         text-align: center;
     }
 }
 
 @media screen and (max-width: 768px) {
-
     .whyus-image img {
         width: 100%;
         height: 80%;
     }
-
 }
 
 @media screen and (max-width: 568px) {

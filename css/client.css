@@ -151,32 +151,27 @@
         width: 100%;
         height: 400px;
     }
-
     .testinomialBox .content {
         font-size: 0.8rem;
         letter-spacing: 0rem;
     }
-
     .testinomialBox .quote {
         width: 10px;
         margin-bottom: 1rem;
         left: 10%;
     }
-
     .testinomialBox .details h3 {
         font-size: 0.9rem;
         font-weight: 400;
         letter-spacing: 0px;
         margin-left: 5px;
     }
-
     .testinomialBox .details h3 span {
         font-size: 0.7rem;
     }
 }
 
 @media (max-width: 400px) {
-
     .swiper-button-next,
     .swiper-button-prev {
         display: none !important;
