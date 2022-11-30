@@ -20,6 +20,7 @@ include 'component/dbConnection.php';
     <!-- Head Title -->
 
     <!--external css-->
+    <link rel="stylesheet" href="css/video.css">
     <link rel="stylesheet" href="css/banner.css">
     <link rel="stylesheet" href="css/short-Banner.css">
     <link rel="stylesheet" href="css/navbar.css">
