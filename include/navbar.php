@@ -8,14 +8,16 @@ include 'component/dbConnection.php';
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Head Title-->
     <?php
-
-    if ($_GET['page'] == NULL) {
-        error_reporting(0);
-    } else {
-        $title = $_GET['page'];
-    ?>
-        <title><?php echo $title; ?></title><?php } ?>
+    $curPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
+    $conn = openConn();
+    $title_sql = "SELECT title from menu where url = '$curPageName'";
+    $stmt_title = $conn->prepare($title_sql);
+    $stmt_title->execute();
+    $row_title = $stmt_title->fetch(PDO::FETCH_ASSOC); ?>
+    <title><?php echo $row_title['title']; ?></title>
+    <!-- Head Title -->
 
     <!--external css-->
     <link rel="stylesheet" href="css/banner.css">
@@ -68,7 +70,7 @@ include 'component/dbConnection.php';
             $result->execute();
             while ($row = $result->fetch(PDO::FETCH_ASSOC)) {
             ?>
-                <li><a href="<?php echo $row['url']; ?>?page=<?php echo $row['title']; ?>">
+                <li><a href="<?php echo $row['url']; ?>">
                         <?php echo $row['title']; ?>
                     </a></li>
             <?php } ?>

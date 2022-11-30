@@ -34,7 +34,7 @@
         </div>
         <!--View Button-->
         <div class="btn-container">
-            <button class="btn-see mb-4">View All</button>
+        <a href="index.php">  <button class="btn-see mb-4">View All</button></a>
         </div>
 
         <!--image row end-->

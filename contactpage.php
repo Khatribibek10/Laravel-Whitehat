@@ -1,6 +1,6 @@
 <?php include 'include/navbar.php'; ?>
-<?php include 'include/pagesBanner.php'; ?>
-
+<?php include 'include/pagesBanner.php'; 
+session_start();?>
 <!--Contact Form-->
 <!--contact-form-container------------------->
 <section id="contact">
@@ -11,36 +11,51 @@
                 <h2 class="line"></h2>
                 <p>Our team would love to hear you!</p>
 
-                <form>
+                <form name="contact_form" method="post" action="component/contactpage_form.php">
+                <?php 
+                            $Msg = "";
+                            if(isset($_GET['error']))
+                            {
+                                $Msg = " Failed to Send Message ";
+                                echo '<div class="alert alert-danger">'.$Msg.'</div>';
+                            }
+
+                            if(isset($_GET['success']))
+                            {
+                                $Msg = " Your Message Has Been Sent ";
+                                echo '<div class="alert alert-success">'.$Msg.'</div>';
+                            }
+                        
+                        ?>
                     <div class="row justify-content-between">
                         <div class="col-5">
                             <div class="mb-3">
                                 <label for="inputFirstName" class="form-label ">First Name</label>
-                                <input type="text" class="form-control" id="inputFirstName" aria-describedby="firstNameHelp">
+                                <input type="text" class="form-control" name="firstName" id="inputFirstName" aria-describedby="firstNameHelp">
                             </div>
                         </div>
                         <div class="col-5">
                             <div class="mb-3">
                                 <label for="inputLastName" class="form-label ">Last Name</label>
-                                <input type="text" class="form-control" id="inputLastName" aria-describedby="lastNameHelp">
+                                <input type="text" class="form-control" name="lastName" id="inputLastName" aria-describedby="lastNameHelp">
                             </div>
                         </div>
                     </div>
 
                     <div class="mb-3">
                         <label for="exampleInputEmail1" class="form-label">Email address</label>
-                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <input type="email" class="form-control" name="email" id="exampleInputEmail1" aria-describedby="emailHelp">
                     </div>
                     <div class="mb-3">
                         <label for="inputPhoneNumber" class="form-label">Phone Number</label>
-                        <input type="text" maxlength="10" class="form-control" id="inputPhoneNumber">
+                        <input type="text" maxlength="10" class="form-control" name="number" id="inputPhoneNumber">
                     </div>
                     <div class="mb-3">
                         <label for="inputMessage" class="form-label">Message</label>
-                        <textarea class="form-control mb-2" placeholder="Enter Your Message Here" id="messageArea"></textarea>
+                        <textarea class="form-control mb-2" name="message" placeholder="Enter Your Message Here" id="messageArea"></textarea>
                     </div>
 
-                    <button type="submit" class="submit-button btn btn-secondary col-md-12 col-10">Send</button>
+                    <button type="submit" class="submit-button btn btn-secondary col-md-12 col-10" name="send">Send</button>
                 </form>
 
 

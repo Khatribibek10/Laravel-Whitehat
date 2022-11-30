@@ -2,12 +2,17 @@
     <div class="row">
         <div class="col-12">
             <div class="banner-content">
+                <!-- Head Title-->
                 <?php
-                $title = $_GET['page'];
-                ?>
-                <h3><?php echo $title; ?></h3>
+                $curPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
+                $conn = openConn();
+                $title_sql = "SELECT title from menu where url = '$curPageName'";
+                $stmt_title = $conn->prepare($title_sql);
+                $stmt_title->execute();
+                $row_title = $stmt_title->fetch(PDO::FETCH_ASSOC); ?>
+                <h3><?php 
+                echo $row_title['title']; ?></h3>
             </div>
         </div>
     </div>
-
 </section>

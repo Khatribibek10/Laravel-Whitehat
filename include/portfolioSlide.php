@@ -10,16 +10,15 @@
             $data_Count = $stmt_portfolio->rowCount();
 
             if ($data_Count < 1) { ?>
-            <div class="swiper-slide" style="color:crimson">No Portfolio Found</div>
+                <div class="swiper-slide" style="color:crimson">No Portfolio Found</div>
 
-            <?php
+                <?php
             } else {
                 while ($row_portfolio = $stmt_portfolio->fetch(PDO::FETCH_ASSOC)) {
 
-            ?>
+                ?>
 
-            <div class="swiper-slide"><img src="upload/portfolio/<?php echo $row_portfolio['portfolio_logo'] ?>"
-                    alt="<?php echo $row_portfolio['portfolio_name'] ?>" width="85px" height="auto"></div>
+                    <div class="swiper-slide"><img src="upload/portfolio/<?php echo $row_portfolio['portfolio_logo'] ?>" alt="<?php echo $row_portfolio['portfolio_name'] ?>" width="85px" height="auto"></div>
 
 
             <?php }
