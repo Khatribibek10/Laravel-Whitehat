@@ -66,7 +66,7 @@
                  </div>
                  <button type="submit" name="contact_submit" class="btn btn-light float-end mb-3">Submit</button>
                  <?php
-                    $curPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
+                    
 
                     use PHPMailer\PHPMailer\PHPMailer;
 
@@ -98,11 +98,12 @@
                             $mail->Body = "<h3>Name : $name <br>Email: $email <br>Message : $message</h3>";
 
                             $mail->send();
-                            echo $pages_from_contact;
+                            //echo $pages_from_contact;
                             echo '<script>alert("We have received your mail.We will contact you shortly.");</script>';
                             echo '<script> if ( window.history.replaceState ) {
                                     window.history.replaceState( null, null, window.location.href );
                                     } </script>';
+                            $curPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
                             header("Refresh:0;Location: $curPageName");
                             exit();
                         } catch (Exception $e) {
