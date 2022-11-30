@@ -1,4 +1,6 @@
 <?php
+
+
 include '../../component/dbConnection.php';
 $conn = OpenConn();
 $client_id = $_GET['id'];
@@ -18,6 +20,6 @@ $stmt_Delete->execute();
 if ($stmt_Delete) {
     header("Location: ../viewClientTestinomial.php?delete");
 } else {
-    $e->message();
+    $e->getMessage();
 }
 ?>

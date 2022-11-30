@@ -67,10 +67,5 @@
 </section>
 <?php //} 
 ?>
-<!-- </div>
-
-    </section> -->
-
-
 <?php include 'include/workBanner.php'; ?>
 <?php include 'include/footer.php'; ?>

@@ -8,7 +8,6 @@
 
      <div class="col-md-1  d-none d-lg-block">
          <h2 class="text-white" style="font-size: 1.5em;"> Links</h2>
-
          <?php
             $conn = OpenConn();
             $result = $conn->prepare("SELECT * FROM menu");
@@ -18,7 +17,6 @@
              <a class="text-decoration-none text-white pb-2" href="" <?php echo $row['url']; ?>">
                  <?php echo $row['title']; ?>
              </a><br>
-
          <?php } ?>
 
      </div>
@@ -66,17 +64,13 @@
                  </div>
                  <button type="submit" name="contact_submit" class="btn btn-light float-end mb-3">Submit</button>
                  <?php
-                    
-
                     use PHPMailer\PHPMailer\PHPMailer;
-
                     require_once 'component/phpmailer/Exception.php';
                     require_once 'component/phpmailer/PHPMailer.php';
                     require_once 'component/phpmailer/SMTP.php';
-
                     $mail = new PHPMailer(true);
 
-                    if (isset($_POST['contact_submit'])) {
+                    if(isset($_POST['contact_submit'])) {
                         $name = $_POST['fullName'];
                         $email = $_POST['email'];
                         $message = $_POST['message'];
@@ -103,9 +97,13 @@
                             echo '<script> if ( window.history.replaceState ) {
                                     window.history.replaceState( null, null, window.location.href );
                                     } </script>';
-                            $curPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
-                            header("Refresh:0;Location: $curPageName");
-                            exit();
+                            $curContactPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
+                           ?>
+<script>
+    window.location.href= $curContactPageName;
+    </script>
+                            
+                            <?php
                         } catch (Exception $e) {
                             //echo $e->getMessage();
                         }

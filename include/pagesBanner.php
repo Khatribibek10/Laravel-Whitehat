@@ -2,7 +2,6 @@
     <div class="row">
         <div class="col-12">
             <div class="banner-content">
-                <!-- Head Title-->
                 <?php
                 $curPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
                 $conn = openConn();

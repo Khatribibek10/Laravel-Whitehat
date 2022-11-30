@@ -81,13 +81,22 @@
                             <a href="include/deleteProject.php?id=<?php echo $row_member['id']; ?>"><button
                                     class="bg-danger">Delete</button></a>
                             <?php } else { ?>
-                            <a href="include/deleteProject.php?id=<?php echo $row_member['id']; ?>"><button
+                            <button onclick="myFunction()"
                                     class="bg-danger">Delete</button></a>
                             <?php } ?>
                         </td>
 
                     </tr>
-
+                    <script>
+function myFunction() {
+  if (confirm("Are you sure you want delete?") == true) {
+    //location.href='viewMenu.php';
+    location.href="include/deleteProject.php?id=<?php echo $row_member['id']; ?>"
+  } else{
+    location.href="viewProject.php";
+  }
+}
+</script>
                     <?php } ?>
 
 

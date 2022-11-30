@@ -62,12 +62,21 @@
                         <td class="colspanrow">
                             <a href="editPortfolioForm.php?id=<?php echo $row_member['id']; ?>"><button
                                     class="bg-light">Edit</button></a>
-                            <a href="include/deletePortfolio.php?id=<?php echo $row_member['id']; ?>"><button
-                                    class="bg-danger">Delete</button></a>
+                            <button onclick="myFunction()"
+                                    class="bg-danger">Delete</button>
                         </td>
 
                     </tr>
-
+                    <script>
+function myFunction() {
+  if (confirm("Are you sure you want delete?") == true) {
+    //location.href='viewMenu.php';
+    location.href="include/deletePortfolio.php?id=<?php echo $row_member['id']; ?>"
+  } else{
+    location.href="viewPortfolio.php";
+  }
+}
+</script>
                     <?php } ?>
 
 
