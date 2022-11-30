@@ -35,7 +35,7 @@
 $stmt = $conn->query('SELECT count(*) FROM team_members');
 $total_team = $stmt->fetchColumn();
 
-$stmt1 = $conn->query('SELECT count(*) FROM team_members');
+$stmt1 = $conn->query('SELECT count(*) FROM project');
 $total_Project = $stmt1->fetchColumn();
 
 $stmt2 = $conn->query('SELECT count(*) FROM client_testinomials');

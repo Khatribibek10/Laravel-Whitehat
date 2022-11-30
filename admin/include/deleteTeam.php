@@ -17,5 +17,5 @@ $stmt_Delete->execute();
 if ($stmt_Delete) {
     header("Location: ../viewTeam.php?delete");
 } else {
-    $e->message();
+    // $e->message();
 }

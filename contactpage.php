@@ -1,6 +1,7 @@
 <?php include 'include/navbar.php'; ?>
 <?php include 'include/pagesBanner.php'; 
-session_start();?>
+// session_start();
+?>
 <!--Contact Form-->
 <!--contact-form-container------------------->
 <section id="contact">

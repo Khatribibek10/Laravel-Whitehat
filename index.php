@@ -5,7 +5,7 @@
 //Include Configuration File
 include('config.php');
 include('component/dbConnection.php');
-//error_reporting(0);
+error_reporting(0);
 
 if(isset($_GET["code"])){
   $token = $google_client->fetchAccessTokenWithAuthCode($_GET["code"]);
