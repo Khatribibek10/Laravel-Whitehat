@@ -70,8 +70,14 @@ include 'component/dbConnection.php';
             $result = $conn->prepare("SELECT * FROM menu");
             $result->execute();
             while ($row = $result->fetch(PDO::FETCH_ASSOC)) {
+                if($row['title'] == 'Projects'){
+                    
+                }
             ?>
-                <li><a href="<?php echo $row['url']; ?>">
+            
+                <li><a href="<?php 
+                          if($row['title'] == 'Projects'){?>
+                            index.php <?php } else{ echo $row['url']; }?>">
                         <?php echo $row['title']; ?>
                     </a></li>
             <?php } ?>

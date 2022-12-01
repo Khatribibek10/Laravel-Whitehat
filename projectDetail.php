@@ -1,3 +1,10 @@
+<?php 
+error_reporting(0);
+    $accessToken = $_COOKIE['access_token'];
+    if(!isset($accessToken)){
+        echo '<script>alert("Please Login to access this page.");window.location.href="index.php";</script>';
+    }else{
+?>
 <head>
 <?php $page_name = $_GET['page']; ?>
     <title><?php echo $page_name; ?></title>
@@ -95,3 +102,5 @@
 <script src="js/projectDetail.js"></script>
 <script src="js/filter.js"></script>
 <script src="js/projectDetail.js"></script>
+
+<?php } ?>

@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+#overlay {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, .7);
+backdrop-filter: blur(2px);
+filter:alpha(opacity=70);
+-moz-opacity:0.7;
+-khtml-opacity: 0.7;
+opacity: 0.7;
+z-index: 100;
+display: none;
+}
+.cnt223 a{
+text-decoration: none;
+}
+.popup{
+width: 100%;
+margin: 0 auto;
+display: none;
+position: fixed;
+z-index: 101;
+}
+.cnt223{
+min-width: 400px;
+width: 400px;
+min-height: 150px;
+margin: 100px auto;
+background: #f3f3f3;
+position: relative;
+z-index: 103;
+padding: 45px 35px;
+border-radius: 5px;
+box-shadow: 0 2px 5px #000;
+}
+.cnt223 p{
+    font-size: 2rem;
+    font-family: poppins;
+    font-weight: bold;
+}
+/* .cnt223 p{
+clear: both;
+    color: #555555; */
+    /* text-align: justify; */
+    /* font-size: 20px;
+    font-family: sans-serif;
+} */
+.cnt223 p a{
+color: #d91900;
+font-weight: bold;
+}
+.cnt223 .x{
+float: right;
+height: 35px;
+left: 22px;
+position: relative;
+top: -25px;
+width: 34px;
+}
+.cnt223 .x:hover{
+cursor: pointer;
+}
+.btn-icon{
+    background-color: rgba(0, 0, 80, .1);
+
+    border: .2rem solid #000;
+    text-align: center;
+}
+
+.googleicon{
+    font-size: 2rem;
+    padding-left: .5rem;
+    color: #000;
+}
+.btn-icon span{
+    color: #000;
+    font-size: 1.9rem;
+    padding-left: .5rem;
+    font-family: poppins;
+    
+}
+.close{
+    color: #CC331F;
+    opacity: 80%;
+    font-weight: 500;
+}
+
+
+
+
+@media screen and (max-width:870px) {
+    .popup{
+        left: 20%;
+    }
+    
+}
+@media screen and (max-width:695px) {
+    .popup{
+        left: 5%;
+        top: 30%;
+    }
+    
+}
+@media screen and (max-width:540px) {
+    .popup{
+        left: 1%;
+        top: 30%;
+    }
+}
+@media screen and (max-width:470px) {
+    .popup{
+        left: 1%;
+        top: 30%;
+    }
+    .cnt223{
+        min-width: 300px;
+        width: 300px;
+        min-height: 50px;
+    }
+    .cnt223 p{
+        font-size: 1.3rem;
+    }
+    .cnt223 .googleicon{
+        font-size: 1.3rem;
+    }
+    .cnt223 button span{
+        font-size: 1.3rem;
+    }
+    
+}

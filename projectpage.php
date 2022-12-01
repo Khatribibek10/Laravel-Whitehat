@@ -1,3 +1,11 @@
+<?php 
+error_reporting(0);
+    $accessToken = $_COOKIE['access_token'];
+    if(!isset($accessToken)){
+        echo '<script>alert("Please Login to access this page.");window.location.href="index.php";</script>';
+    }else{
+?>
+
 <?php include 'include/navbar.php'; ?>
 <?php include 'include/pagesBanner.php'; ?>
 <!-- Sponsor Slider-->
@@ -69,3 +77,4 @@
 ?>
 <?php include 'include/workBanner.php'; ?>
 <?php include 'include/footer.php'; ?>
+            <?php } ?>

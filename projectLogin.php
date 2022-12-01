@@ -1,0 +1,13 @@
+<div class="popup">
+    <div class="cnt223 text-center">
+    <p>Login with Google</p>
+    <a href="<?php echo $google_client->createAuthUrl(); ?>"><button class="btn-icon"><i class="bi bi-google googleicon"></i><span>Google</span></button></a>
+    <br>
+    <br>
+    <a href="localhost/whitehat/home.php" class="close">Close</a>
+    <br>
+    <br>
+    <p style="font-size: 10px !important; color: red !important">*You must login to go through our projects</p> 
+    
+    </div>
+    </div>
