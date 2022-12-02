@@ -51,10 +51,14 @@
                             <option value="Graphic Designing">Graphic Designing</option>
                         </select>
 
-                        <label for="project_link" class="form_label pt-3"
-                            style="color: rgb(148, 145, 145) ; font-size: 2em;">Project Link</label>
-                        <input type="text" id="project_link" name="project_link" class="form__input "
-                            placeholder="Enter image name(.jpg, .png, .jpeg) name or video link" required>
+                        <label for="video_link" class="form_label pt-3"
+                            style="color: rgb(148, 145, 145) ; font-size: 2em;">Youtube Video id (optional)</label>
+                        <input type="text" id="video_link" name="video_link" class="form__input "
+                            placeholder="Enter video link">
+
+                        <label for="images" class="form_label pt-3"
+                            style="color: rgb(148, 145, 145) ; font-size: 2em;">Upload Images (optional)</label>
+                        <input type="file" multiple id="images" name="images[]" class="form__input ">
 
                         <label for="project_status" class="form_label pt-3"
                             style="color: rgb(148, 145, 145) ; font-size: 2em;">Project Status</label>

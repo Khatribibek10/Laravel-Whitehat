@@ -5,7 +5,7 @@
 $stmt = $conn->query('SELECT count(*) FROM team_members');
 $total_team = $stmt->fetchColumn();
 
-$stmt1 = $conn->query('SELECT count(*) FROM project');
+$stmt1 = $conn->query('SELECT count(*) FROM portfolio');
 $total_Project = $stmt1->fetchColumn();
 
 $stmt2 = $conn->query('SELECT count(*) FROM client_testinomials');
@@ -13,6 +13,9 @@ $total_client_testinomial = $stmt2->fetchColumn();
 
 $stmt3 = $conn->query('SELECT count(*) FROM portfolio');
 $total_portfolio = $stmt3->fetchColumn();
+
+$stmt4 = $conn->query('SELECT count(*) FROM google_user');
+$total_google_user = $stmt4->fetchColumn();
 
 
 ?>
@@ -59,12 +62,22 @@ $total_portfolio = $stmt3->fetchColumn();
                         </div>
                     </div>
                 </div>
-                <div class="card card-3">
+                <div class="card card-4">
                     <div class="card--data">
                         <div class="card--content text-center">
                             <h5 class="card--title">Total Client Testinomial</h5>
                             <h1>
                                 <?php echo ($total_client_testinomial); ?>
+                            </h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-5">
+                    <div class="card--data">
+                        <div class="card--content text-center">
+                            <h5 class="card--title">Total Google User</h5>
+                            <h1>
+                                <?php echo ($total_google_user); ?>
                             </h1>
                         </div>
                     </div>

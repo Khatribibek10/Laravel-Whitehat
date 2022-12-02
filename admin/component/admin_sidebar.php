@@ -1,4 +1,3 @@
-
 <div class="sidebar">
     <ul class="sidebar--items">
         <li>
@@ -35,6 +34,12 @@
             <a href="viewClientTestinomial.php">
                 <span class="icon icon-6"><i class="fa-solid fa-user"></i></span>
                 <span class="sidebar--item mx-3">Client Testemonial</span>
+            </a>
+        </li>
+        <li>
+            <a href="viewGoogleUser.php">
+                <span class="icon icon-6"><i class="fa-regular fa-user"></i></span>
+                <span class="sidebar--item mx-3">Google User</span>
             </a>
         </li>
         <li>

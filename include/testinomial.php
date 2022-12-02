@@ -25,7 +25,7 @@
                         <div class="testinomialBox">
                             <img src="assets/images/quote.png" class="quote" alt="quote" style="width: 100px;">
                             <div class="content d-flex justify-content-between flex-column">
-                                <p>
+                                <p class="mt-2">
                                     <?php echo $row_client['client_say'] ?>
                                 </p>
                                 <div class="details">

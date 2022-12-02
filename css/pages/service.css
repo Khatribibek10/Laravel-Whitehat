@@ -1,16 +1,38 @@
 .row .card-box {
     width: 48%;
+    /* height: 500px; */
+    /* height: 50; */
     margin: 20px 0px;
 }
+.card-box img{
+    height: 400px;
+    width: 90%;
+ 
+}
+
 
 .row .card-box2 {
     width: 50%;
     padding: 1em;
 }
+.card-title{
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: vollkorn;
+    letter-spacing: 1px;
+}
+.card-text{
+    font-size: 1rem;
+    font-family: poppins;
+    letter-spacing: 1px;
+    text-align: justify;
+    padding: 10px;
+}
 
 .services-card {
     box-shadow: 0 2px 0 0 #888888;
     padding: 20px;
+    
 }
 
 .card-img-top {
@@ -24,6 +46,23 @@
 .icon {
     font-size: 48px;
     color: #e6e6e6;
+}
+
+.equal-height-columns {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    /* flex-wrap: wrap; */
+}
+
+.equal-columns-content {
+    height: 100%;
+}
+
+.service-column{
+    min-width: 100%;
+    
 }
 
 
@@ -68,6 +107,11 @@
     transition: 1s;
 }
 
+.services-card span{
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
 @media only screen and (max-width: 992px) {
     .banner-content h3 {
         font-size: 3em;
@@ -90,8 +134,20 @@
 @media only screen and (max-width: 580px) {
     .row .card-box {
         width: 100%;
+        margin-top: 0px;
     }
     .bg-text h1 {
         font-size: 3rem;
+    }
+    .services-card span{
+        font-size: 1rem;
+    }
+    .services-card ol li{
+        font-size: 0.8rem;
+    }
+    .card-box img{
+        height: 250px;
+        width: 70%;
+        
     }
 }

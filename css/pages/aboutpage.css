@@ -1,4 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Vollkorn:wght@500&display=swap");
+
 /* know about whitehat */
+
+.just{
+    text-align: justify !important;
+}
+h6{
+    font-size: 1.3rem !important;
+    font-family: vollkorn;
+
+}
+p{
+    font-size: 1.1rem;
+}
+
 
 .know-image {
     padding-top: 100px;
@@ -37,5 +53,14 @@
         margin-bottom: 20px;
         margin-top: 165px;
         padding-top: 0;
+    }
+}
+
+@media screen and (max-width: 568px) {
+    
+    p{
+        font-size: 0.4em;
+        line-height: 1.6;
+        letter-spacing: 0.8px;
     }
 }
