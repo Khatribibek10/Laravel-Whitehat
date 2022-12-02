@@ -23,6 +23,20 @@ margin: 0 auto;
 display: none;
 position: fixed;
 z-index: 101;
+transition: all 1s ease-in-out;
+top: -200px;
+animation: drop 0.5s ease-in-out forwards;
+}
+@keyframes drop {
+    0%{}
+    70%{
+        transform: translateY(250px);
+        
+    }
+    100%{
+        transform: translateY(150px);
+    }
+    
 }
 .cnt223{
 min-width: 400px;

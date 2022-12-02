@@ -23,9 +23,9 @@
                             ?></h2>
                         <!-- <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p> -->
                         <div class="btn-live">
-                            <a href="projectDetail.php?page=<?php echo $row_project['portfolio_name']; ?>" class="go-live">See <span>Projects</span></a>
+                            <a href="index.php" class="go-live">See <span>Projects</span></a>
                             <div class="icon-links">
-                                <a href="#"><i class="fas fa-eye"></i></a>
+                                <a href="index.php"><i class="fas fa-eye"></i></a>
                             </div>
                         </div>
                     </div>

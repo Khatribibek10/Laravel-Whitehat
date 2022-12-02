@@ -85,16 +85,19 @@ include 'projectLogin.php';
       $data = $google_service->userinfo->get();
       $name = $data['given_name'];
       $email = $data['email'];
-
+      echo $name;
       /* Setting Cookie */
+      if(!empty($name)){
+        setcookie("cookie_name", $name, time() + (86400 * 30), "/");
+      }
+      if(!empty($email)){
+        setcookie("cookie_email", $email, time() + (86400 * 30), "/");
+      }
       setcookie("access_token", $access_token, time() + (86400 * 30), "/");
-      setcookie("cookie_name", $name, time() + (86400 * 30), "/");
-      setcookie("cookie_email", $email, time() + (86400 * 30), "/");
-
-
+      //setcookie("cookie_name", $name, time() + (86400 * 30), "/");
+      
       $access_token_from_cookie = $_COOKIE['access_token'];
-      $email = $_COOKIE['cookie_email'];
-      $name = $_COOKIE['cookie_name'];
+      if(!empty($email) && !empty($name)){
       $sql= "INSERT INTO google_user(fullname,google_email) VALUES ('$name','$email')";
       $stmt_google = $conn->prepare($sql);
       $stmt_google ->execute();
@@ -102,6 +105,9 @@ include 'projectLogin.php';
         header('Location:projectpage.php');
       }else{include 'projectLogin.php';
       }
+    }else{
+      echo 'error';
+    }
       }else{include 'projectLogin.php';
   }
 }else{include 'projectLogin.php';

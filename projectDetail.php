@@ -71,8 +71,9 @@ error_reporting(0);
                     } elseif ($project_category == 'Videography') {
                     ?>
                         <div class="itembox Videography">
-                            <img src="<?php echo $row_project['project_link']; ?>" alt="">
-                        </div>
+                            <?php include 'include/videography.php'; ?>
+</div> 
+                            <!--<img src="<?php //echo $row_project['project_link']; ?>" alt="">-->
                     <?php
                     } elseif ($project_category == 'Advertisement') {
                     ?>
