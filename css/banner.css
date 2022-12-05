@@ -31,7 +31,7 @@
     margin: 0;
     padding: 20px;
     color: #ffffff;
-    font-size: 4em;
+    font-size: 2.4em;
 }
 
 .banner-content p {
@@ -42,7 +42,7 @@
 
 @media only screen and (max-width: 992px) {
     .banner-content h3 {
-        font-size: 3em;
+        font-size: 2em;
     }
     .banner-content p {
         font-size: 1.2em;
@@ -52,7 +52,7 @@
 
 @media only screen and (max-width: 768px) {
     .banner-content h3 {
-        font-size: 2em;
+        font-size: 1.5em;
     }
     .banner-content p {
         font-size: 0.9em;

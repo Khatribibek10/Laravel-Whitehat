@@ -113,6 +113,12 @@
     font-size: 1.3rem;
 }
 
+@media only screen and (max-width: 1400px) {
+    .card {
+        height: 725px !important;
+    }
+}
+
 @media only screen and (max-width: 992px) {
     .banner-content h3 {
         font-size: 3em;
@@ -129,6 +135,10 @@
 @media only screen and (max-width: 768px) {
     .row .card-box2 {
         width: 100%;
+    }
+    .card {
+        width: 100% !important;
+        height: 850px !important;
     }
 }
 
