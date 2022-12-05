@@ -14,7 +14,7 @@
             $result->execute();
             while ($row = $result->fetch(PDO::FETCH_ASSOC)) {
             ?>
-             <a class="text-decoration-none text-white pb-2" href="" <?php echo $row['url']; ?>">
+             <a class="text-decoration-none text-white pb-2" href=" <?php echo $row['url']; ?>">
                  <?php echo $row['title']; ?>
              </a><br>
          <?php } ?>

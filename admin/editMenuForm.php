@@ -28,12 +28,12 @@
                         <label for="menuTitle" class="form-label"
                             style="color: rgb(148, 145, 145) ; font-size: 2em;">Menu
                             Title</label>
-                        <input type="text" id="menuTitle" value="<?php echo $row['title']; ?>" name="menuTitle"
+                        <input type="text" id="menuTitle" value="<?php echo $row['title']; ?>" name="menuTitle" autocomplete="off"
                             class="form__input" placeholder="menuTitle" required>
                         <label for="urlPath" class="form-label"
                             style="color: rgb(148, 145, 145) ; font-size: 2em;">Enter
                             Path for URL</label>
-                        <input type="text" id="urlPath" value="<?php echo $row['url']; ?>" name="urlPath"
+                        <input type="text" id="urlPath" value="<?php echo $row['url']; ?>" name="urlPath" autocomplete="off"
                             class="form__input" placeholder="Enter Path for URL" required>
 
 

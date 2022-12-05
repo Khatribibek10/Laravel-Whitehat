@@ -31,7 +31,8 @@ if (isset($_POST['submit'])) {
             header("Location: ../adminDashboard.php");
 
         } else {
-            echo "<script>alert('Incorrect Password');document.location='../admin_login.php';</script>";
+            // echo "<script>alert('Incorrect Password');document.location='../admin_login.php';</script>";
+            header("Location: ../admin_login.php?login_error");
             die();
         }
     }

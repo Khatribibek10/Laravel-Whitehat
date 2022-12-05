@@ -28,13 +28,13 @@
                                     jpeg.)</span></label>
                             <input class="form-control" value="<?php echo $row_portfolio['portfolio_logo']; ?>"
                                 type="file" id="portfolioLogo" name="portfolioLogo"><img
-                                src="../upload/portfolio/<?php echo $row_portfolio['portfolio_logo']; ?>" width="150px"
+                                src="../upload/portfolio/<?php echo $row_portfolio['portfolio_logo']; ?>" width="150px" autocomplete="off"
                                 height="100px">
                         </div>
                         <label for="portfolio_name" class="form_label pt-3"
                             style="color: rgb(148, 145, 145) ; font-size: 2em;">Portfolio Name</label>
                         <input type="text" id="portfolio_name" name="portfolio_name" class="form__input "
-                            placeholder="Portfolio" value="<?php echo $row_portfolio['portfolio_name'] ?>" required>
+                            placeholder="Portfolio" value="<?php echo $row_portfolio['portfolio_name'] ?>" autocomplete="off" required>
 
 
 

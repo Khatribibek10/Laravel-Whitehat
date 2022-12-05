@@ -21,19 +21,19 @@
                                     jpeg.)</span></label>
                             <input class="form-control" type="file" id="memberProfile" name="memberProfile">
                         </div>
-                        <input type="text" id="name" name="name" class="form__input" placeholder="Fullname" required>
+                        <input type="text" id="name" name="name" class="form__input" placeholder="Fullname" autocomplete="off" required>
                         <input type="text" id="degisnation" name="degisnation" class="form__input"
-                            placeholder="degisnation" required>
-                        <input type="date" id="joined_date" name="joined_date" class="form__input"
+                            placeholder="degisnation" autocomplete="off" required>
+                        <input type="date" id="joined_date" autocomplete="off" name="joined_date" class="form__input"
                             placeholder="joined date" required>
-                        <input type="text" id="facebooklinks" name="facebooklinks" class="form__input"
-                            placeholder="Facebook links" required>
-                        <input type="text" id="twitterLink" name="twitterlink" class="form__input"
-                            placeholder="Twitter links" required>
-                        <input type="text" id="instagramlink" name="instagramlink" class="form__input"
-                            placeholder="Instagram links" required>
-                        <input type="text" id="linkdinlink" name="linkdinlink" class="form__input"
-                            placeholder="Linkdin links" required>
+                        <input type="text" id="facebooklinks" autocomplete="off" name="facebooklinks" class="form__input"
+                            placeholder="Facebook links" >
+                        <input type="text" id="twitterLink" autocomplete="off" name="twitterlink" class="form__input"
+                            placeholder="Twitter links" >
+                        <input type="text" id="instagramlink" autocomplete="off" name="instagramlink" class="form__input"
+                            placeholder="Instagram links" >
+                        <input type="text" id="linkdinlink" autocomplete="off" name="linkdinlink" class="form__input"
+                            placeholder="Linkdin links" >
 
 
                         <div class="form-check">

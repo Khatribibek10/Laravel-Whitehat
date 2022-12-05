@@ -39,7 +39,7 @@
 
                         <label for="project_title" class="form_label pt-3"
                             style="color: rgb(148, 145, 145) ; font-size: 2em;">Project Title</label>
-                        <input type="text" id="project_title" name="project_title" class="form__input "
+                        <input type="text" id="project_title" name="project_title" class="form__input " autocomplete="off"
                             placeholder="Enter Project Title" required>
 
                         <label for="project_category" class="form_label pt-3"

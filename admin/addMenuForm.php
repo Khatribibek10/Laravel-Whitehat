@@ -17,12 +17,16 @@
 
                         <label for="menuTitle" class="form-label"
                             style="color: rgb(148, 145, 145) ; font-size: 2em;">Menu Title</label>
-                        <input type="text" id="menuTitle" name="menuTitle" class="form__input" placeholder="Enter Menu Title"
+                        <input type="text" id="menuTitle" name="menuTitle" class="form__input" placeholder="Enter Menu Title" autocomplete="off"
                             required>
                         <label for="urlPath" class="form-label"
                             style="color: rgb(148, 145, 145) ; font-size: 2em;">Enter Path for URL</label>
-                        <input type="text" id="urlPath" name="urlPath" class="form__input"
+                        <input type="text" id="urlPath" name="urlPath" class="form__input" autocomplete="off"
                             placeholder="Enter Path for URL" required>
+
+                            <label for="image" class="form-label"
+                            style="color: rgb(148, 145, 145) ; font-size: 2em;">Upload Image for banner</label>
+                        <input type="file" id="image" name="image" class="form__input">
 
 
                         <div class="form-check">

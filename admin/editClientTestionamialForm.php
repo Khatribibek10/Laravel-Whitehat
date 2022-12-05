@@ -28,26 +28,26 @@
                                         jpeg.)</span></label>
                                 <input class="form-control" value="<?php echo $row_client['client_image']; ?>"
                                     type="file" id="client_image" name="client_image"><img
-                                    src="../upload/client/<?php echo $row_client['client_image']; ?>" width="150px"
+                                    src="../upload/client/<?php echo $row_client['client_image']; ?>" width="150px" autocomplete="off"
                                     height="100px">
                             </div>
                             <label for="client_name" class="form_label pt-3"
                                 style="color: rgb(148, 145, 145) ; font-size: 2em;">Client Name</label>
 
                             <input type="text" id="client_name" name="client_name" class="form__input "
-                                placeholder="Client Name" value="<?php echo $row_client['client_name'] ?>"
+                                placeholder="Client Name" value="<?php echo $row_client['client_name'] ?>" autocomplete="off"
                                 required>
 
                             <label for="client_degisnation" class="form_label pt-3"
                                 style="color: rgb(148, 145, 145) ; font-size: 2em;">Client Degisnation</label>
 
                             <input type="text" id="client_degisnation" name="client_degisnation" class="form__input "
-                                placeholder="Client Degisnation" value="<?php echo $row_client['client_degisnation'] ?>"
+                                placeholder="Client Degisnation" value="<?php echo $row_client['client_degisnation'] ?>" autocomplete="off"
                                 required>
 
                             <label for="client_name" class="form_label pt-3"
                                 style="color: rgb(148, 145, 145) ; font-size: 2em;">Client Say</label>
-                            <textarea class="form-control mb-2" name="client_say" id="client_say"
+                            <textarea class="form-control mb-2" name="client_say" id="client_say" autocomplete="off"
                                 required><?php echo $row_client['client_say'] ?></textarea>
 
 

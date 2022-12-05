@@ -23,9 +23,9 @@
                             ?></h2>
                         <!-- <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p> -->
                         <div class="btn-live">
-                            <a href="index.php" class="go-live">See <span>Projects</span></a>
+                            <a href="google_login.php" class="go-live">See <span>Projects</span></a>
                             <div class="icon-links">
-                                <a href="index.php"><i class="fas fa-eye"></i></a>
+                                <a href="google_login.php"><i class="fas fa-eye"></i></a>
                             </div>
                         </div>
                     </div>
@@ -34,7 +34,7 @@
         </div>
         <!--View Button-->
         <div class="btn-container">
-        <a href="index.php">  <button class="btn-see mb-4">View All</button></a>
+        <a href="google_login.php">  <button class="btn-see mb-4">View All</button></a>
         </div>
 
         <!--image row end-->

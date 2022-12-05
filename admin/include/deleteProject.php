@@ -2,8 +2,9 @@
 include '../../component/dbConnection.php';
 $conn = OpenConn();
 $project_id = $_GET['id'];
+echo($project_id);
 
-//delete photo on folder
+// //delete photo on folder
 $sql_project = "SELECT * FROM project WHERE id = '$project_id'";
 $stmt_project = $conn->prepare($sql_project);
 $stmt_project->execute();

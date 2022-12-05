@@ -103,13 +103,12 @@
         <div class="col-md-5 col-11 text-center">
             <h4 class="fw-bold">Our mission</h4>
             <h1 class="line"></h1>
-            <p class=" just">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio alias, reiciendis
-                perspiciatis impedit inventore unde, cum accusantium officia obcaecati repellendus debitis veritatis.
-                Aperiam, ab pariatur ipsam maxime assumenda animi nihil?</p>
-            <p class="mt-1 just">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta hic dolore pariatur
-                nostrum repellendus.
-                A cumque illum ipsa? Ullam nemo quia ea molestiae consectetur consequuntur laborum necessitatibus
-                veritatis facere repellat.</p>
+            <p class=" just">We at Whitehat Event and Photography produce videos that motivate people to take action.
+                We inspire your audience to take action by communicating your purpose, vision, and services
+                that reflect our shared values of impact, beauty, innovation, wholeness, and overcoming adversity.
+                We do this through inspirational videography and photography approaches. We do this activity in
+                an effort to affect people emotionally and inspire them to respond to a call to action.</p>
+
         </div>
 
         <div class="col-md-6 col-11 text-center">

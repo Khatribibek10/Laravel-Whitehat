@@ -85,6 +85,10 @@ nav .icon-burger .line {
     transition: all 0.3s ease-in-out;
 }
 
+.logout-div button{
+   border-radius: 5px;
+}
+
 @media screen and (max-width: 920px) {
     nav .logo {
         float: none;

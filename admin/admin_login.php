@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
 
     <link href="//maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css " rel="stylesheet " id="bootstrap-css ">
     <link rel="stylesheet" href="admin_css/admin_login.css">
@@ -13,47 +15,50 @@
 
 </head>
 
-<body id="main">
-    <!-- HeaderLogo Started -->
+<body>
+    <!-- HeaderLogo Started
     <div class="container-fluid text-center p-3 top">
         <a href="index.html">
             <h3>WHITE HAT EVENTS AND PHOTOGRAPHY </h3>
         </a>
-    </div>
+    </div> -->
     <!-- HeaderLogo Ended -->
-    <section class="login-block">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-5 banner-sec">
-                    <img class="loginImg" src="../assets/images/loginImage.png" alt="Login Image">
-                </div>
-                <div class="col-md-7 login-sec">
-                    <h2 class="text-center">Admin Login</h2>
+    <section class="vh-100 bg-light">
+        <div class="container py-5 h-100">
+            <div class="row d-flex justify-content-center align-items-center h-100">
+                <div class="col-12 col-md-8 col-lg-6 col-xl-5">
+                    <div class="card shadow-2-strong border-0">
+                        
+                        <div class="card-body p-5 text-center" style="background-color: #666666">
+                        <img src="../assets/images/whevents and photography.png"  class="img-fluid admin-logo" alt="">
+                            <h3 class="mb-5 text-white">Admin Login</h3>
+                            <form action="component/admin_loginAuth.php" method="post">
+                                <?php include 'include/messagebox.php' ?>
+                                <div class="form-outline mb-4">
+                                    <input type="text" id="username" name="username" class="form-control form-control" autocomplete="off"
+                                        placeholder="Username" />
+                                </div>
 
-                    <form class="login-form" name="loginForm" action="component/admin_loginAuth.php" method="POST">
-                        <input type="text" id="user" name="username" id="username" class="form__input"
-                            placeholder="Username">
-                        <input type="password" id="pass" name="password" id="password" class="form__input"
-                            placeholder="Password">
+                                <div class="form-outline mb-4">
+                                    <input type="password" id="password" name="password" autocomplete="off"
+                                        class="form-control form-control" placeholder="Password" />
+                                </div>
 
-                        <!-- <a href="#"><label style="float: right;"><u>Forgot Password?</u></label></a> -->
-
-                        <div class="form-check">
-                            <input type="submit" name="submit" value="Login" class="btn btn-login">
+                                <button class="btn btn- btn btn-block" name="submit" style="background-color: #ffffff"
+                                    type="submit">
+                                    Login
+                                </button>
+                            </form>
                         </div>
-
-                    </form>
-                    <div class=" text-center account">
-                        <!-- <span>Forget Password <a href="#"><Label style="color: #2ccd59;"><u>click here</u></Label></a> -->
-                        </span>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
 
 </body>
 

@@ -1,8 +1,8 @@
 <?php
 error_reporting(0);
-$accessToken = $_COOKIE['access_token'];
+$accessToken = $_COOKIE['cookie_email'];
 if (!isset($accessToken)) {
-    echo '<script>alert("Please Login to access this page.");window.location.href="index.php";</script>';
+    echo '<script>alert("Please Login to access this page.");window.location.href="google_login.php";</script>';
 } else {
 ?>
 
@@ -22,15 +22,9 @@ if (!isset($accessToken)) {
         <div class="col-12">
             <div class="banner-content">
                 <!-- Head Title-->
-                <?php
 
-    //$curPageName = substr($_SERVER["SCRIPT_NAME"], strrpos($_SERVER["SCRIPT_NAME"], "/") + 1);
-    // $conn = openConn();
-    // $title_sql = "SELECT title from menu where url = '$curPageName'";
-    // $stmt_title = $conn->prepare($title_sql);
-    // $stmt_title->execute();
-    // $row_title = $stmt_title->fetch(PDO::FETCH_ASSOC); ?>
-                <h3><?php echo $page_name; ?>
+                <h3>
+                    <?php echo $page_name; ?>
                 </h3>
             </div>
         </div>
@@ -78,19 +72,19 @@ if (!isset($accessToken)) {
         <div class="itembox Videography">
             <?php include 'include/videography.php'; ?>
         </div>
-        <!--<img src="<?php //echo $row_project['project_link']; ?>" alt="">-->
-                    <?php
+
+        <?php
                 } elseif ($project_category == 'Advertisement') {
-                    ?>
-                        <div class="itembox Advertisement">
-                            <img src="upload/portfolio/<?php echo $row_project['project_link']; ?>" alt="">
-                        </div>
-                    <?php
+        ?>
+        <div class="itembox Advertisement">
+            <img src="upload/portfolio/<?php echo $row_project['project_link']; ?>" alt="">
+        </div>
+        <?php
                 } elseif ($project_category == 'Graphic Designing') {
-                    ?>
-                        <div class="itembox Grpahic Designing">
-                            <img src="upload/portfolio/<?php echo $row_project['project_link']; ?>" alt="">
-                        </div>
+        ?>
+        <div class="itembox Grpahic Designing">
+            <img src="upload/portfolio/<?php echo $row_project['project_link']; ?>" alt="">
+        </div>
         <?php
                 }
             }
@@ -103,7 +97,9 @@ if (!isset($accessToken)) {
 <?php include 'include/workBanner.php'; ?>
 
 <?php include 'include/footer.php'; ?>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js" integrity="sha512-Zq2BOxyhvnRFXu0+WE6ojpZLOU2jdnqbrM1hmVdGzyeCa1DgM3X5Q4A/Is9xA1IkbUeDd7755dNNI/PzSf2Pew==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"
+    integrity="sha512-Zq2BOxyhvnRFXu0+WE6ojpZLOU2jdnqbrM1hmVdGzyeCa1DgM3X5Q4A/Is9xA1IkbUeDd7755dNNI/PzSf2Pew=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 <script src="js/projectDetail.js"></script>
 <script src="js/filter.js"></script>

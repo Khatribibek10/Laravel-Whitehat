@@ -1,32 +1,32 @@
 <?php include 'component/admin_header.php' ?>
 
 <section class="main">
-<?php include 'component/admin_sidebar.php' ?>
-<div class="main--content">
-    <div class="recent--statement1">
-        <div class="add-portfolio mt-3">
-            <a href="addPortfolioForm.php" class="text-decoration-none"> <button class="btn btn-secondary">Add
-                    Portfolio</button></a>
-        </div>
-        <div class="title">
-            <h2 class="section--title">Listed Portfolio</h2>
+    <?php include 'component/admin_sidebar.php' ?>
+    <div class="main--content">
+        <div class="recent--statement1">
+            <div class="add-portfolio mt-3">
+                <a href="addPortfolioForm.php" class="text-decoration-none"> <button class="btn btn-secondary">Add
+                        Portfolio</button></a>
+            </div>
+            <div class="title">
+                <h2 class="section--title">Listed Portfolio</h2>
 
-        </div>
-        <div class="table">
-            <table>
-            <?php include 'include/messagebox.php'?>
-                <thead>
-                    <tr>
-                        <th>S.N</th>
-                        <th>Portfolio Name</th>
-                        <th>Portfolio Logo</th>
-                        <th>Action</th>
+            </div>
+            <div class="table">
+                <table>
+                    <?php include 'include/messagebox.php' ?>
+                    <thead>
+                        <tr>
+                            <th>S.N</th>
+                            <th>Portfolio Name</th>
+                            <th>Portfolio Logo</th>
+                            <th>Action</th>
 
 
-                    </tr>
-                </thead>
-                <tbody>
-                    <?php
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <?php
                     // pagination start 
                     
                     $perPage = 6;
@@ -50,57 +50,56 @@
                     ?>
 
 
-                    <tr>
-                        <td>
-                            <?php echo ($serial_no++); ?>
-                        </td>
-                        <td>
-                            <?php echo $row_member['portfolio_name']; ?>
-                        </td>
-                        <td><img src="../upload/portfolio/<?php echo $row_member['portfolio_logo']; ?>" alt=""></td>
+                        <tr>
+                            <td>
+                                <?php echo ($serial_no++); ?>
+                            </td>
+                            <td>
+                                <?php echo $row_member['portfolio_name']; ?>
+                            </td>
+                            <td><img src="../upload/portfolio/<?php echo $row_member['portfolio_logo']; ?>" alt=""></td>
 
-                        <td class="colspanrow">
-                            <a href="editPortfolioForm.php?id=<?php echo $row_member['id']; ?>"><button
-                                    class="bg-light">Edit</button></a>
-                            <button onclick="myFunction()"
-                                    class="bg-danger">Delete</button>
-                        </td>
+                            <td class="colspanrow">
+                                <a href="editPortfolioForm.php?id=<?php echo $row_member['id']; ?>"><button
+                                        class="bg-light">Edit</button></a>
+                                <button onclick="myFunction()" style="background-color: #dc4e41;">Delete</button>
+                            </td>
 
-                    </tr>
-                    <script>
-function myFunction() {
-  if (confirm("Are you sure you want delete?") == true) {
-    //location.href='viewMenu.php';
-    location.href="include/deletePortfolio.php?id=<?php echo $row_member['id']; ?>"
-  } else{
-    location.href="viewPortfolio.php";
-  }
-}
-</script>
-                    <?php } ?>
+                        </tr>
+                        <script>
+                            function myFunction() {
+                                if (confirm("Are you sure you want delete?") == true) {
+                                    //location.href='viewMenu.php';
+                                    location.href = "include/deletePortfolio.php?id=<?php echo $row_member['id']; ?>"
+                                } else {
+                                    location.href = "viewPortfolio.php";
+                                }
+                            }
+                        </script>
+                        <?php } ?>
 
 
-                </tbody>
+                    </tbody>
 
-            </table>
+                </table>
 
-            <div aria-label="Page navigation example">
-                <ul class="pagination justify-content-center">
+                <div aria-label="Page navigation example">
+                    <ul class="pagination justify-content-center">
 
-                    <?php
+                        <?php
                     for ($page = 1; $page <= $total_pages; $page++) { ?>
 
-                    <li class="page-item"><a class="page-link" href="<?php echo "?page=$page"; ?>">
-                            <?php echo $page; ?>
+                        <li class="page-item"><a class="page-link" href="<?php echo "?page=$page"; ?>">
+                                <?php echo $page; ?>
 
-                            <?php } ?>
-                        </a></li>
+                                <?php } ?>
+                            </a></li>
 
-                </ul>
+                    </ul>
+                </div>
             </div>
-        </div>
 
+        </div>
     </div>
-                    </div>
 </section>
 <?php include 'component/admin_footer.php'; ?>

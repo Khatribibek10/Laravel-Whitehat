@@ -4,6 +4,14 @@ $conn = OpenConn();
 
 if (isset($_POST['submit'])) {
 
+
+    //form details
+    $portfolio_id = $_POST['portfolio_id'];
+    $project_title = $_POST['project_title'];
+    $project_category = $_POST['project_category'];
+    $video_link = $_POST['video_link'];
+    $project_status = $_POST['project_status'];
+
     $images = $_FILES['images'];
 
     # Number of images
@@ -31,12 +39,6 @@ if (isset($_POST['submit'])) {
                 # crating upload path on root directory
                 $img_upload_path = '../../upload/project/' . $new_img_name;
 
-                //form details
-                $portfolio_id = $_POST['portfolio_id'];
-                $project_title = $_POST['project_title'];
-                $project_category = $_POST['project_category'];
-                $video_link = $_POST['video_link'];
-                $project_status = $_POST['project_status'];
 
                 if (empty($portfolio_id) || empty($project_title) || empty($project_category) || empty($project_status)) {
                     echo "<script> alert('Field cannot be empty');document.location='../addProjectForm.php';</script>";
@@ -55,6 +57,22 @@ if (isset($_POST['submit'])) {
 
 
             }
+        } else {
+            if (empty($portfolio_id) || empty($project_title) || empty($project_category) || empty($project_status)) {
+                echo "<script> alert('Field cannot be empty');document.location='../addProjectForm.php';</script>";
+            } else {
+                //insert into database
+                $sql = "INSERT INTO project(portfolio_id, project_title, project_category, img_name, video_link, project_status) VALUES ('$portfolio_id','$project_title','$project_category',' ','$video_link','$project_status')";
+                $stmt = $conn->prepare($sql);
+                $stmt->execute();
+
+                if ($stmt) {
+                    header("Location: ../viewProject.php?success");
+                    move_uploaded_file($tmp_name, $img_upload_path);
+
+                }
+            }
+
         }
     }
 }

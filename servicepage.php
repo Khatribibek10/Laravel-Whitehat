@@ -9,63 +9,55 @@
                 <img src="assets/images/camera.jpg" class="card-img-top img-fluid text-center" alt="project1">
                 <div class="card-body">
                     <h5 class="card-title text-center">Photography</h5>
-                    <p class="card-text">Some quick example text to
-                        ple text to build on the card title and make up the bulk of the card's the unique needs of
-                        each and every customer. We make care to comprehend the company as if it were
-                        our own. We recognize the difficulties and develop ideas and techniques that transform any
-                        difficulty into an opportunity. We ensure that the strategies we develop are safe and don't
-                        interfere with the operations of our clients. We have a pool of advisors and specialists who
-                        have
-                        advanced training in the relevant sector. We use a methodical, analytical approach that is
-                        We ensure that the strategies we develop are safe and don't
-                        interfere with the operations of our clients. We have a pool of advisors and specialists who
-                        have
-                        advanced training in the relevant sector. We use a methodical, analytical approach that is
-                        effective. We ensure that we have a workable solution that is not just business-centric but
-                        alsobuild on the card title and make up the bulk of the card's content.</p>
+                    <p class="card-text">Something can be recorded so that we can keep it forever. Through photography,
+                        we can observe things that might otherwise go unnoticed. Using photography, you can make your
+                        ideas visible to others.
+                        It is impossible to deny how quickly time passes. Additionally, you must be able to communicate
+                        effectively with your subjects in order to put them at ease, gain their cooperation, or elicit
+                        the desired reactions.</p>
                 </div>
             </div>
         </div>
         <div class="card-box">
             <div class="card border-0" style="width: 100%;">
-                <img src="assets/images/videography.jpg" class="card-img-top img-fluid text-center" width="100%" height="100%"
-                    alt="project2">
+                <img src="assets/images/videography.jpg" class="card-img-top img-fluid text-center" width="100%"
+                    height="100%" alt="project2">
                 <div class="card-body">
                     <h5 class="card-title text-center">Corporate Ads Creation and VideoGraphy</h5>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of
-                        the card's the unique needs of each and every customer. We make care to comprehend the
-                        company as if it were
-                        our own. We recognize the difficulties and develop ideas and techniques that transform any
-                        difficulty into an opportunity. We ensure that the strategies we develop are safe and don't
-                        interfere with the operations of our clients. We have a pool of advisors and specialists who
-                        have
-                        advanced training in the relevant sector. We use a methodical, analytical approach that is
-                        effective. We ensure that we have a workable solution that is not just business-centric but
-                        also
-                        compliant with community standards through data-driven analysis and research. content.</p>
+                    <p class="card-text">It involves letting people know that you are available for business and that
+                        you are a real person.
+                        Your brand will have a voice thanks to video, which also enables you to react rapidly to news
+                        events,
+                        consumer trends, and any other pertinent information that becomes viral.</p>
                 </div>
             </div>
         </div>
 
         <div class="card-box">
             <div class="card border-0" style="width: 100%;">
-                <img src="assets/images/printing.jpg" class="card-img-top img-fluid text-center" width="100%" height="100%"
-                    alt="project1">
+                <img src="assets/images/printing.jpg" class="card-img-top img-fluid text-center" width="100%"
+                    height="100%" alt="project1">
                 <div class="card-body">
                     <h5 class="card-title text-center">Printing</h5>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
-                        card's content.</p>
+                    <p class="card-text">Custom printing is essential for the expansion of your company. All types of
+                        businesses rely heavily
+                        on this marketing strategy. Through more sales and improved brand recognition, it offers a
+                        practical way
+                        to advertise your company and spur growth.</p>
                 </div>
             </div>
         </div>
         <div class="card-box">
             <div class="card border-0" style="width: 100%;">
-                <img src="assets/images/graphics_design.jpg" class="card-img-top img-fluid text-center" width="100%" height="100%"
-                    alt="project2">
+                <img src="assets/images/graphics_design.jpg" class="card-img-top img-fluid text-center" width="100%"
+                    height="100%" alt="project2">
                 <div class="card-body">
                     <h5 class="card-title text-center">Infographics and Graphics Designing</h5>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
-                        card's content.</p>
+                    <p class="card-text">Similar to how it can be simpler to watch a movie than read a book, there are
+                        instances when a picture speaks
+                        a thousand words. Infographics are visual representations of data, knowledge, and information.
+                        An infographic provides a clear and accurate overview of a subject by combining text, photos,
+                        and charts.</p>
                 </div>
             </div>
         </div>
@@ -74,7 +66,7 @@
     </div>
 
     <div class="row service-column  justify-content-evenly  mt-4">
-        <div class="card-box2" >
+        <div class="card-box2">
             <div class="services-card">
                 <i class="fas fa-camera" style="font-size: 30px;"></i><span class="h6 ms-4"> Photography</span><br>
 
@@ -85,7 +77,7 @@
                     <li>Corporate event Photography</li>
                 </ol>
             </div>
-            
+
             <div class="services-card">
                 <i class="fas fa-video" style="font-size: 30px;"></i><span class="h6 ms-4"> Corporate Ads Creation and
                     Videography</span><br>

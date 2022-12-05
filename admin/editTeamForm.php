@@ -32,24 +32,24 @@
                                 jpeg.)</span></label>
                         <input class="form-control" value="<?php echo $row_member['image']; ?>" type="file"
                             id="memberProfile" name="memberProfile"><img
-                            src="../upload/team/<?php echo $row_member['image']; ?>" width="150px" height="100px">
+                            src="../upload/team/<?php echo $row_member['image']; ?>" width="150px" height="100px" autocomplete="off">
                     </div>
                     <input type="text" id="name" value="<?php echo $row_member['name']; ?>" name="name"
-                        class="form__input" placeholder="Fullname" required>
+                        class="form__input" placeholder="Fullname" autocomplete="off" required>
                     <input type="text" id="degisnation" value="<?php echo $row_member['degisnation']; ?>"
-                        name="degisnation" class="form__input" placeholder="degisnation" required>
+                        name="degisnation" class="form__input" autocomplete="off" placeholder="degisnation" required>
                     <input type="date" id="joined_date" value="<?php echo $row_member['joined_date']; ?>"
-                        name="joined_date" class="form__input" placeholder="joined date" required>
+                        name="joined_date" class="form__input" autocomplete="off"  placeholder="joined date" required>
                     <input type="text" id="facebooklinks" value="<?php echo $row_member['facebook_link']; ?>"
-                        name="facebooklinks" class="form__input" placeholder="Facebook links" required>
+                        name="facebooklinks" class="form__input" autocomplete="off" placeholder="Facebook links" required>
                     <input type="text" id="twitterLink" name="twitterlink"
-                        value="<?php echo $row_member['twitter_link']; ?>" class="form__input"
+                        value="<?php echo $row_member['twitter_link']; ?>" autocomplete="off" class="form__input"
                         placeholder="Twitter links" required>
                     <input type="text" id="instagramlink" name="instagramlink"
-                        value="<?php echo $row_member['instagram_link']; ?>" class="form__input"
+                        value="<?php echo $row_member['instagram_link']; ?>" autocomplete="off" class="form__input"
                         placeholder="Instagram links" required>
                     <input type="text" id="linkdinlink" name="linkdinlink"
-                        value="<?php echo $row_member['linkdin_link']; ?>" class="form__input"
+                        value="<?php echo $row_member['linkdin_link']; ?>" autocomplete="off" class="form__input"
                         placeholder="Linkdin links" required>
 
 

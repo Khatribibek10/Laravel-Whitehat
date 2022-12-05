@@ -1,18 +1,22 @@
-*{
+* {
     margin: 0;
     padding: 0;
 }
-.container{
+
+.container {
     margin-top: 5%;
 }
-h1{
+
+h1 {
     margin-bottom: 50px !important;
 }
-.play-btn{
+
+.play-btn {
     width: 50px !important;
     height: 50px !important;
 }
-.play-btn{
+
+.play-btn {
     width: 50px !important;
     position: relative !important;
     top: 196% !important;
@@ -23,24 +27,38 @@ h1{
     opacity: 0;
 }
 
-.col-md-4:hover .play-btn{
+.col-md-4:hover .play-btn {
     opacity: 1;
 }
-.modal-content{
+
+.modal-box{
+    width: 700px;
+    height: 700px;
+}
+
+.modal-content {
     background: transparent !important;
     border: none !important;
 }
-.modal-body{
+
+.modal-body {
     position: relative;
     padding-top: 56.25%;
-    width: 60%;
-    height: auto;
+    width: 100%;
+    height: 100%;
 }
-.modal-body iframe{
-    position: absolute;
-    top: -600%;
-    right: -110%;
-}
+
+@media screen and (max-width: 768px) {
+    .play-btn {
+        position: relative !important;
+        top: 196% !important;
+        left: 44% !important;
+    }
+
+   }
+
+/*
+
 
  @media screen  and (max-width:768px){
     .modal-body iframe{
@@ -57,4 +75,4 @@ h1{
     }
 
     
-}
+} */

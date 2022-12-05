@@ -69,8 +69,13 @@
                                 <?php echo $row_member['project_category']; ?>
                             </td>
                             <td>
+                                <?php if (($row_member['project_category']) == 'Photography') { ?>
                                 <img src="../upload/project/<?php echo $row_member['img_name']; ?>" alt="images"
                                     width="100px" height="100px">
+                                <?php } else { ?>
+                                <img src="https://img.youtube.com/vi/<?php echo $row_member['video_link']; ?>/hqdefault.jpg"
+                                    class="img-fluid" alt="image">
+                                <?php } ?>
                             </td>
                             <td>
                                 <?php echo $row_member['project_status']; ?>
@@ -84,7 +89,7 @@
                                 <a href="include/deleteProject.php?id=<?php echo $row_member['id']; ?>"><button
                                         class="bg-danger">Delete</button></a>
                                 <?php } else { ?>
-                                <button onclick="myFunction()" class="bg-danger">Delete</button></a>
+                                <button onclick="myFunction();" style="background-color: #dc4e41;">Delete</button></a>
                                 <?php } ?>
                             </td>
 
