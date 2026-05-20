@@ -30,5 +30,9 @@ class AppServiceProvider extends ServiceProvider
             $view->with('menus', $menus);
             $view->with('siteSettings', $siteSettings);
         });
+
+        \Illuminate\Support\Facades\Blade::directive('embedUrl', function ($expression) {
+            return "<?php echo \App\Helpers\VideoEmbed::toEmbedUrl({$expression}); ?>";
+        });
     }
 }
