@@ -73,7 +73,6 @@ class GoogleUserResource extends Resource
     {
         return [
             'index' => Pages\ListGoogleUsers::route('/'),
-            'create' => Pages\CreateGoogleUser::route('/create'),
             'edit' => Pages\EditGoogleUser::route('/{record}/edit'),
         ];
     }

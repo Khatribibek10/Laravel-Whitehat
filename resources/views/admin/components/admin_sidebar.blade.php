@@ -21,7 +21,7 @@
         <li>
             <a href="viewProject.php">
                 <span class="icon icon-4"><i class="fa-solid fa-diagram-project"></i></span>
-                <span class="sidebar--item mx-3">Projects</span>
+                <span class="sidebar--item mx-3">Projet</span>
             </a>
         </li>
         <li>

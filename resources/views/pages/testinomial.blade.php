@@ -1,28 +1,33 @@
 <!--Client Testinomial-->
-<section id="clientSwiper">
-    <!-- Swiper -->
+<section id="clientSwiper" class="testimonial-polish">
     <div class="swiper myClient">
-        <h2 class="text-center">Our Client Testinomials</h2>
-        <h1 class="line"></h1>
+        <div class="testimonial-heading">
+            <h2>Our Client Testimonials</h2>
+            <span class="testimonial-heading__line"></span>
+        </div>
         <div class="swiper-wrapper">
             @forelse($client_testinomials ?? [] as $client)
+                @php
+                    $clientImagePath = str_contains($client->client_image ?? '', '/')
+                        ? $client->client_image
+                        : 'client/' . $client->client_image;
+                @endphp
                 <div class="swiper-slide">
-                    <div class="testinomialBox">
-                        <img src="{{ asset('assets/images/quote.png') }}" class="quote" alt="quote" style="width: 100px;">
-                        <div class="content d-flex justify-content-between flex-column">
-                            <p class="mt-2">{{ $client->client_say }}</p>
-                            <div class="details">
-                                <div class="imgBx">
-                                    <img src="{{ asset('upload/client/' . $client->client_image) }}" alt="{{ $client->client_name }}" width="100%" height="100%">
+                    <article class="testimonial-card">
+                        <div class="testimonial-card__quote" aria-hidden="true">“</div>
+                        <div class="testimonial-card__content">
+                            <p>{{ $client->client_say }}</p>
+                            <div class="testimonial-card__profile">
+                                <div class="testimonial-card__avatar">
+                                    <img src="{{ asset('upload/' . $clientImagePath) }}" alt="{{ $client->client_name }}">
                                 </div>
-                                <h3 style="font-size: 0.9em;">
-                                    {{ $client->client_name }}<br><span style="font-size: 0.8em;">
-                                        {{ $client->client_degisnation }}
-                                    </span>
-                                </h3>
+                                <div class="testimonial-card__meta">
+                                    <h3>{{ $client->client_name }}</h3>
+                                    <span>{{ $client->client_degisnation }}</span>
+                                </div>
                             </div>
                         </div>
-                    </div>
+                    </article>
                 </div>
             @empty
                 <div class="swiper-slide" style="color:crimson">No Client Testinomial Found</div>

@@ -1,5 +1,5 @@
 <!-- Happy Client -->
-<section id="happyclient-section">
+<section id="happyclient-section" class="section-polish">
     <div class="counter-up">
         <div class="content">
             <div class="box">
@@ -12,7 +12,7 @@
             <div class="box ">
                 <div class="icon "><i class="fas fa-list "></i></div>
                 <div class="counter ">{{ $total_portfolio ?? 0 }}</div>
-                <div class="text ">Completed Projects</div>
+                <div class="text ">Completed Projet</div>
             </div>
             <div class="box ">
                 <div class="icon "><i class="fas fa-users "></i></div>
@@ -24,7 +24,7 @@
                     <i class="fas fa-history"></i>
                 </div>
                 <div class=" counter ">{{ $total_portfolio ?? 0 }}</div>
-                <div class="text ">Total PortFolio</div>
+                <div class="text ">Total Portfolio</div>
             </div>
         </div>
     </div>

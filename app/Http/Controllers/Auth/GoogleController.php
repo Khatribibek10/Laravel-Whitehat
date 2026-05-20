@@ -11,6 +11,9 @@ class GoogleController extends Controller
 {
     public function redirectToGoogle()
     {
+        if (session('access_token')) {
+            return redirect()->route('project');
+        }
         return Socialite::driver('google')->redirect();
     }
 

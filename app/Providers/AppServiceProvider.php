@@ -2,9 +2,11 @@
 
 namespace App\Providers;
 
+use App\Models\Menu;
+use App\Models\SiteSetting;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Facades\View;
-use App\Models\Menu;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -22,7 +24,11 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         View::composer('*', function ($view) {
-            $view->with('menus', Menu::all());
+            $menus = Schema::hasTable('menu') ? Menu::all() : collect();
+            $siteSettings = Schema::hasTable('site_settings') ? SiteSetting::query()->first() : null;
+
+            $view->with('menus', $menus);
+            $view->with('siteSettings', $siteSettings);
         });
     }
 }

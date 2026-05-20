@@ -1,7 +1,7 @@
 <!-- Footer -->
-<div class="row justify-content-evenly bg-black pt-4 m-0">
+<div class="row justify-content-evenly bg-black pt-4 m-0 footer-polish">
     <div class="col-md-2 col-10">
-        <img class="img-fluid" src="{{ asset('assets/images/whevents and photography.png') }}" alt="logo">
+        <img class="img-fluid footer-logo" src="{{ filled($siteSettings?->site_logo) ? asset('upload/' . $siteSettings->site_logo) : asset('assets/images/whevents and photography.png') }}" alt="{{ $siteSettings->site_name ?? 'logo' }}">
     </div>
 
     <div class="col-md-1 d-none d-lg-block">
@@ -16,10 +16,15 @@
     <div class="visit-us col-md-3 col-10">
         <h2 class="text-white" style="font-size: 1.5em;"> Visit us</h2>
         <i class="bi bi-geo-alt text-white"></i>
-        <span class="text-white" style="font-size: 0.9em;">Jyoti Bhawan, Kanti Path, Kathmandu 44600</span><br>
+        <span class="text-white" style="font-size: 0.9em;">{{ $siteSettings->location ?? 'Jyoti Bhawan, Kanti Path, Kathmandu 44600' }}</span><br>
 
         <i class="bi bi-envelope text-white"></i>
-        <span class="text-white" style="font-size: 0.9em;">whitehateventsandphotography@gmail.com</span>
+        <span class="text-white" style="font-size: 0.9em;">{{ $siteSettings->contact_email ?? 'whitehateventsandphotography@gmail.com' }}</span>
+        @if(filled($siteSettings?->contact_phone))
+            <br>
+            <i class="bi bi-telephone text-white"></i>
+            <span class="text-white" style="font-size: 0.9em;">{{ $siteSettings->contact_phone }}</span>
+        @endif
     </div>
 
     <div class="col-md-3 d-none d-md-block">
@@ -80,10 +85,11 @@
             slidesPerView: "auto",
             coverflowEffect: {
                 rotate: 0,
-                stretch: -15,
-                depth: 80,
-                modifier: 3,
-                slideShadows: true,
+                stretch: -35,
+                depth: 140,
+                modifier: 1.2,
+                scale: 0.9,
+                slideShadows: false,
             },
             navigation: {
                 nextEl: ".swiper-button-next",
@@ -92,6 +98,14 @@
             autoplay: {
                 delay: 6000,
                 disableOnInteraction: false,
+            },
+            breakpoints: {
+                0: {
+                    spaceBetween: 12,
+                },
+                768: {
+                    spaceBetween: 24,
+                },
             },
             loop: true,
         });

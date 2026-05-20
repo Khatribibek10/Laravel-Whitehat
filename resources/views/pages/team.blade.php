@@ -1,35 +1,43 @@
-<!--Team-->
+<!--Team Section -->
 <section class="team-section">
-    <div class="team-container">
-        <h2 class="text-center">Our Team</h2>
-        <h1 class="line"></h1>
-        <div class="team-row">
+    <div class="container-custom">
+        <div class="section-header">
+            <span class="section-label">Our Team</span>
+            <h2>Meet The Team</h2>
+        </div>
+        <div class="team-grid">
             @forelse($team_members ?? [] as $member)
                 <div class="team-card">
-                    <div class="card-img">
-                        <img src="{{ asset('upload/team/' . $member->image) }}" width="100%" height="100%" alt="{{ $member->name }}">
+                    <div class="team-image">
+                        <img src="{{ str_contains($member->image, '/') ? asset('upload/' . $member->image) : asset('upload/team/' . $member->image) }}" alt="{{ $member->name }}">
                     </div>
-                    <div class="card-info">
+                    <div class="team-info">
                         <h3>{{ $member->name }}</h3>
                         <p>{{ $member->degisnation }}</p>
-                        <div class="social-icons">
+                        <div class="team-social">
+                            @if($member->facebook_link)
+                                <a href="{{ $member->facebook_link }}" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            @endif
+                            @if($member->twitter_link)
+                                <a href="{{ $member->twitter_link }}" target="_blank"><i class="fab fa-twitter"></i></a>
+                            @endif
+                            @if($member->instagram_link)
+                                <a href="{{ $member->instagram_link }}" target="_blank"><i class="fab fa-instagram"></i></a>
+                            @endif
                             @if($member->linkdin_link)
-                                <a href="{{ $member->facebook_link }}"><img src="{{ asset('assets/icons/facebook.svg') }}" alt="facebook"></a>
-                                <a href="{{ $member->twitter_link }}"><img src="{{ asset('assets/icons/twitter.svg') }}" alt="twitter"></a>
-                                <a href="{{ $member->instagram_link }}"><img src="{{ asset('assets/icons/instagram.svg') }}" alt="instagram"></a>
-                                <a href="{{ $member->linkdin_link }}"><img src="{{ asset('assets/icons/linkedin.svg') }}" alt="linkedin"></a>
-                            @else
-                                <div class="swiper-slide" style="color:crimson">No Social icons Found</div>
+                                <a href="{{ $member->linkdin_link }}" target="_blank"><i class="fab fa-linkedin-in"></i></a>
                             @endif
                         </div>
                     </div>
                 </div>
             @empty
-                <div class="swiper-slide" style="color:crimson">No Team Members Found</div>
+                <div class="col-12 text-center">
+                    <p>No Team Members Found</p>
+                </div>
             @endforelse
         </div>
-        <div class="btn-container">
-            <a href="{{ route('team') }}" class="text-decoration-none" style="margin-right: 65px;"><button class="btn-see mb-4">View All</button></a>
+        <div class="text-center mt-4">
+            <a href="{{ route('team') }}" class="btn-link">View All Team</a>
         </div>
     </div>
 </section>

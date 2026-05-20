@@ -3,7 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ $pageTitle ?? 'WhiteHat' }}</title>
+    @php
+        $siteTitle = 'Whitehat Events and Photography';
+        $resolvedPageTitle = trim((string) ($pageTitle ?? ''));
+        $documentTitle = filled($resolvedPageTitle)
+            ? "{$resolvedPageTitle} - {$siteTitle}"
+            : $siteTitle;
+    @endphp
+    <title>{{ $documentTitle }}</title>
     <!--external css-->
     <link rel="stylesheet" href="{{ asset('css/videography.css') }}">
     <link rel="stylesheet" href="{{ asset('css/banner.css') }}">
@@ -13,6 +20,7 @@
     <link rel="stylesheet" href="{{ asset('css/footer.css') }}">
     <link rel="stylesheet" href="{{ asset('css/client.css') }}">
     <link rel="stylesheet" href="{{ asset('css/project.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/sponsor.css') }}">
     <link rel="stylesheet" href="{{ asset('css/happyclient.css') }}">
     <link rel="stylesheet" href="{{ asset('css/line.css') }}">
     <link rel="stylesheet" href="{{ asset('css/team-section.css') }}">
@@ -22,6 +30,10 @@
     <link rel="stylesheet" href="{{ asset('css/pages/projectDetail.css') }}">
     <link rel="stylesheet" href="{{ asset('css/pages/contactpage.css') }}">
     <link rel="stylesheet" href="{{ asset('css/pages/service.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/projects.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/page-banner.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/pages-container.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/site-redesign.css') }}">
     <!--external css-->
 
     <!--bootstrap-cdn-->

@@ -4,14 +4,13 @@ namespace App\Filament\Resources;
 
 use App\Filament\Resources\TeamMemberResource\Pages;
 use App\Filament\Resources\TeamMemberResource\RelationManagers;
+use App\Filament\Support\FileUploadHelpers;
 use App\Models\TeamMember;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class TeamMemberResource extends Resource
 {
@@ -27,7 +26,13 @@ class TeamMemberResource extends Resource
                     ->required()
                     ->maxLength(255),
                 Forms\Components\FileUpload::make('image')
-                    ->image(),
+                    ->disk('uploads')
+                    ->directory('team')
+                    ->visibility('public')
+                    ->image()
+                    ->fetchFileInformation(FileUploadHelpers::fetchFileInformationCondition())
+                    ->getUploadedFileUsing(FileUploadHelpers::getUploadedFileUsing('team'))
+                    ->mutateDehydratedStateUsing(FileUploadHelpers::prependDirectoryOnDehydrate('team')),
                 Forms\Components\TextInput::make('degisnation')
                     ->maxLength(255),
                 Forms\Components\DatePicker::make('joined_date'),
@@ -48,7 +53,9 @@ class TeamMemberResource extends Resource
             ->columns([
                 Tables\Columns\TextColumn::make('name')
                     ->searchable(),
-                Tables\Columns\ImageColumn::make('image'),
+                Tables\Columns\ImageColumn::make('image')
+                    ->disk('uploads')
+                    ->getStateUsing(fn (TeamMember $record): ?string => blank($record->image) ? null : (str_contains($record->image, '/') ? $record->image : 'team/' . $record->image)),
                 Tables\Columns\TextColumn::make('degisnation')
                     ->searchable(),
                 Tables\Columns\TextColumn::make('joined_date')

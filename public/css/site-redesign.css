@@ -1,0 +1,329 @@
+body {
+    background: #faf7f2;
+    color: #18212d;
+}
+
+.nav-polish {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+@media screen and (max-width: 992px) {
+    .nav-polish {
+        position: fixed;
+        left: 0;
+        right: 0;
+        z-index: 3000;
+    }
+
+    .nav-polish .links {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: calc(100vh - 70px);
+        z-index: 3001;
+        background: #fff;
+    }
+
+    .mobile-toggle {
+        z-index: 3002;
+    }
+
+    body.menu-open {
+        overflow: hidden;
+    }
+}
+
+.nav-polish .links a {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.nav-polish .logout-div button,
+.banner-polish .btn,
+.work-banner-polish .btn-explore,
+.team-polish .btn-see,
+.project-page-polish .content a {
+    border-radius: 999px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.nav-polish .logout-div button:hover,
+.banner-polish .btn:hover,
+.work-banner-polish .btn-explore:hover,
+.team-polish .btn-see:hover,
+.project-page-polish .content a:hover {
+    transform: translateY(-2px);
+}
+
+.banner-polish {
+    min-height: 88vh;
+}
+
+.banner-polish .banner-content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 18px;
+}
+
+.banner-polish h3 {
+    text-shadow: 0 8px 30px rgba(0, 0, 0, 0.28);
+}
+
+.section-polish,
+.about-page-polish,
+.service-page-polish,
+.team-page-polish,
+.contact-page-polish,
+.project-page-polish,
+.project-detail-polish,
+.testimonial-polish,
+.footer-polish {
+    position: relative;
+}
+
+#aboutus-section .about-paragraph,
+.about-page-polish .equal-columns-content,
+.service-page-polish .card,
+.service-page-polish .services-card,
+.contact-page-polish .contact-form,
+.project-detail-polish .img-zoom,
+.project-detail-head {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 24px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+#aboutus-section .about-paragraph {
+    padding: 28px;
+}
+
+#aboutus-section .btn,
+.contact-page-polish .submit-button,
+.service-page-polish .services-card,
+.work-banner-polish .btn-explore {
+    border-radius: 18px;
+}
+
+#whyus-section .grid-container {
+    gap: 18px;
+}
+
+#whyus-section .whyus-content,
+#whyus-section .whyus-logo {
+    border-radius: 20px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+#happyclient-section .counter-up .content .box {
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.08);
+}
+
+.team-polish .team-card,
+.team-page-polish .team-card {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.12);
+}
+
+.team-polish .card-info,
+.team-page-polish .card-info {
+    background: #fff;
+}
+
+.testimonial-polish .testinomialBox {
+    border-radius: 26px;
+    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.12);
+}
+
+.testimonial-polish .swiper-button-next,
+.testimonial-polish .swiper-button-prev {
+    color: #ffffff;
+}
+
+.work-banner-polish .bg-text {
+    border-radius: 28px;
+    background: linear-gradient(135deg, rgba(17, 24, 39, 0.86), rgba(31, 41, 55, 0.66));
+    padding: 48px 20px;
+}
+
+.project-page-polish {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px 20px 40px;
+}
+
+.project-home-polish .image {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.12);
+}
+
+.project-page-polish .card {
+    width: min(320px, 100%);
+    border-radius: 28px;
+    overflow: hidden;
+    border: 0;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+}
+
+.project-page-polish .content {
+    padding: 22px;
+}
+
+.project-page-polish .contentBx h3 {
+    margin-bottom: 10px;
+}
+
+.project-page-polish .contentBx p {
+    margin-bottom: 16px;
+    color: #5b6472;
+    line-height: 1.6;
+}
+
+.project-detail-head {
+    margin: 10px 0 24px;
+    padding: 26px;
+}
+
+.project-detail-head h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.project-detail-slug {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #f0ebe3;
+    color: #7a5d2f;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.project-detail-head p {
+    margin: 0;
+    color: #5b6472;
+    line-height: 1.7;
+}
+
+.project-detail-polish .img-zoom {
+    overflow: hidden;
+}
+
+.project-detail-polish .img-zoom img,
+.project-detail-polish .img-zoom iframe {
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+.project-detail-card-copy {
+    padding: 18px 18px 22px;
+}
+
+.project-detail-card-copy h4 {
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.project-detail-card-copy p {
+    margin: 0;
+    color: #5b6472;
+    line-height: 1.6;
+}
+
+.contact-page-polish .contact-form,
+.contact-page-polish .box {
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.contact-page-polish .contact-form {
+    padding: 24px;
+}
+
+.contact-page-polish iframe {
+    min-height: 100%;
+}
+
+.service-page-polish .card,
+.service-page-polish .services-card {
+    overflow: hidden;
+}
+
+.service-page-polish .card-img-top {
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+.footer-polish {
+    margin-top: 40px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.footer-polish form .form-control {
+    border-radius: 14px;
+}
+
+@media (max-width: 991px) {
+    .banner-polish {
+        min-height: 68vh;
+    }
+
+    #aboutus-section .about-paragraph,
+    .contact-page-polish .contact-form {
+        margin-top: 24px;
+    }
+
+    .project-page-polish {
+        gap: 22px;
+    }
+}
+
+@media (max-width: 767px) {
+    .banner-polish {
+        min-height: 58vh;
+    }
+
+    .banner-polish .banner-content h3 {
+        font-size: 2.1rem;
+        line-height: 1.25;
+    }
+
+    #aboutus-section .about-paragraph,
+    .about-page-polish .equal-columns-content,
+    .contact-page-polish .contact-form,
+    .project-detail-head {
+        padding: 20px;
+    }
+
+    .contact-page-polish .row[style],
+    .contact-page-polish .container {
+        width: 100% !important;
+    }
+
+    .project-page-polish {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .footer-polish {
+        border-top-left-radius: 24px;
+        border-top-right-radius: 24px;
+    }
+}

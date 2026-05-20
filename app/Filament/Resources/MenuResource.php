@@ -3,15 +3,13 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\MenuResource\Pages;
-use App\Filament\Resources\MenuResource\RelationManagers;
+use App\Filament\Support\FileUploadHelpers;
 use App\Models\Menu;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class MenuResource extends Resource
 {
@@ -26,11 +24,25 @@ class MenuResource extends Resource
                 Forms\Components\TextInput::make('title')
                     ->required()
                     ->maxLength(255),
+                Forms\Components\TextInput::make('banner_title')
+                    ->maxLength(255)
+                    ->helperText('Used for the page banner heading. Leave empty to use the menu title.'),
                 Forms\Components\TextInput::make('url')
                     ->required()
                     ->maxLength(255),
                 Forms\Components\FileUpload::make('image')
-                    ->image(),
+                    ->disk('uploads')
+                    ->directory('menu')
+                    ->visibility('public')
+                    ->image()
+                    ->fetchFileInformation(FileUploadHelpers::fetchFileInformationCondition())
+                    ->getUploadedFileUsing(FileUploadHelpers::getUploadedFileUsing('menu'))
+                    ->mutateDehydratedStateUsing(FileUploadHelpers::prependDirectoryOnDehydrate('menu'))
+                    ->label('Banner Image'),
+                Forms\Components\Textarea::make('description')
+                    ->label('Banner Description')
+                    ->rows(3)
+                    ->columnSpanFull(),
             ]);
     }
 
@@ -40,9 +52,13 @@ class MenuResource extends Resource
             ->columns([
                 Tables\Columns\TextColumn::make('title')
                     ->searchable(),
+                Tables\Columns\TextColumn::make('banner_title')
+                    ->toggleable(isToggledHiddenByDefault: true),
                 Tables\Columns\TextColumn::make('url')
                     ->searchable(),
-                Tables\Columns\ImageColumn::make('image'),
+                Tables\Columns\ImageColumn::make('image')
+                    ->disk('uploads')
+                    ->getStateUsing(fn (Menu $record): ?string => blank($record->image) ? null : (str_contains($record->image, '/') ? $record->image : 'menu/' . $record->image)),
                 Tables\Columns\TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()

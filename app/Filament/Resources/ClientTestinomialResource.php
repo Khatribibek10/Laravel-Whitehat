@@ -4,14 +4,13 @@ namespace App\Filament\Resources;
 
 use App\Filament\Resources\ClientTestinomialResource\Pages;
 use App\Filament\Resources\ClientTestinomialResource\RelationManagers;
+use App\Filament\Support\FileUploadHelpers;
 use App\Models\ClientTestinomial;
 use Filament\Forms;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
-use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class ClientTestinomialResource extends Resource
 {
@@ -27,7 +26,13 @@ class ClientTestinomialResource extends Resource
                     ->required()
                     ->maxLength(255),
                 Forms\Components\FileUpload::make('client_image')
-                    ->image(),
+                    ->disk('uploads')
+                    ->directory('client')
+                    ->visibility('public')
+                    ->image()
+                    ->fetchFileInformation(FileUploadHelpers::fetchFileInformationCondition())
+                    ->getUploadedFileUsing(FileUploadHelpers::getUploadedFileUsing('client'))
+                    ->mutateDehydratedStateUsing(FileUploadHelpers::prependDirectoryOnDehydrate('client')),
                 Forms\Components\TextInput::make('client_degisnation')
                     ->maxLength(255),
                 Forms\Components\Textarea::make('client_say')
@@ -41,7 +46,9 @@ class ClientTestinomialResource extends Resource
             ->columns([
                 Tables\Columns\TextColumn::make('client_name')
                     ->searchable(),
-                Tables\Columns\ImageColumn::make('client_image'),
+                Tables\Columns\ImageColumn::make('client_image')
+                    ->disk('uploads')
+                    ->getStateUsing(fn (ClientTestinomial $record): ?string => blank($record->client_image) ? null : (str_contains($record->client_image, '/') ? $record->client_image : 'client/' . $record->client_image)),
                 Tables\Columns\TextColumn::make('client_degisnation')
                     ->searchable(),
                 Tables\Columns\TextColumn::make('created_at')

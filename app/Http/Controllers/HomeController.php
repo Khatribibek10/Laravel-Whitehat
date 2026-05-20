@@ -2,18 +2,18 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
-use App\Models\Menu;
+use App\Models\ClientTestinomial;
+use App\Models\ContactInquiry;
 use App\Models\Portfolio;
 use App\Models\Project;
 use App\Models\TeamMember;
-use App\Models\ClientTestinomial;
+use Illuminate\Http\Request;
 
 class HomeController extends Controller
 {
     public function index()
     {
-        $portfolios = Portfolio::take(4)->get();
+        $portfolios = Portfolio::withCount('projects')->latest()->take(6)->get();
         $team_members = TeamMember::take(3)->get();
         $client_testinomials = ClientTestinomial::all();
         $total_team = TeamMember::count();
@@ -35,6 +35,24 @@ class HomeController extends Controller
 
     public function submitContact(Request $request)
     {
+        $validated = $request->validate([
+            'firstName' => 'nullable|string|max:255',
+            'lastName' => 'nullable|string|max:255',
+            'fullName' => 'nullable|string|max:255',
+            'email' => 'required|email|max:255',
+            'number' => 'nullable|string|max:50',
+            'message' => 'required|string',
+        ]);
+
+        ContactInquiry::create([
+            'first_name' => $validated['firstName'] ?? null,
+            'last_name' => $validated['lastName'] ?? null,
+            'full_name' => $validated['fullName'] ?? null,
+            'email' => $validated['email'],
+            'phone' => $validated['number'] ?? null,
+            'message' => $validated['message'],
+        ]);
+
         return redirect()->back()->with('success', 'We have received your mail. We will contact you shortly.');
     }
 
@@ -46,25 +64,47 @@ class HomeController extends Controller
     public function team()
     {
         $team_members = TeamMember::paginate(8);
+
         return view('team', compact('team_members'))->with('pageTitle', 'Our Team');
     }
 
     public function project()
     {
-        if (!session('access_token')) {
-            return redirect('/')->with('error', 'Please Login to access this page.');
+        if (! session('access_token')) {
+            return redirect()->route('google.login');
         }
-        $portfolios = Portfolio::all();
-        return view('project', compact('portfolios'))->with('pageTitle', 'Projects');
+
+        $projects = Project::with('portfolio')
+            ->orderBy('sort_order')
+            ->orderByDesc('created_at')
+            ->get();
+
+        return view('project', compact('projects'))->with('pageTitle', 'Project');
     }
 
-    public function projectDetail($id)
+    public function projectDetail(Portfolio $portfolio)
     {
-        if (!session('access_token')) {
-            return redirect('/')->with('error', 'Please Login to access this page.');
+        if (! session('access_token')) {
+            return redirect()->route('google.login');
         }
-        $portfolio = Portfolio::findOrFail($id);
-        $projects = Project::where('portfolio_id', $id)->get();
+
+        $portfolio->load([
+            'projects' => fn ($query) => $query
+                ->orderBy('sort_order')
+                ->orderByDesc('created_at'),
+        ]);
+
+        $projects = $portfolio->projects;
+
         return view('projectDetail', compact('portfolio', 'projects'))->with('pageTitle', $portfolio->portfolio_name);
+    }
+
+    public function singleProject(Project $project)
+    {
+        if (! session('access_token')) {
+            return redirect()->route('google.login');
+        }
+
+        return view('singleProject', compact('project'))->with('pageTitle', $project->project_title);
     }
 }

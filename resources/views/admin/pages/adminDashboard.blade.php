@@ -91,7 +91,7 @@ $total_google_user = $stmt4->fetchColumn();
         <!--Statement Section Started-->
         <div class="recent--statement">
             <div class="title">
-                <h2 class="section--title">Recent Projects</h2>
+                <h2 class="section--title">Recent Projet</h2>
                 <a href="viewProject.php">
                     <button class="btn-viewAll">View All</button>
                 </a>
