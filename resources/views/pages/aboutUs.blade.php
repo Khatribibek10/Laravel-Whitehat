@@ -1,25 +1,17 @@
 <!-- About Section -->
-<section class="about-bw section">
+<section class="about-bw about-bw--centered section">
     <div class="container-fluid-custom">
-        <div class="about-bw__grid">
-            <div class="about-bw__images reveal">
-                <div class="about-bw__image about-bw__image--primary">
-                    <img src="{{ asset('assets/images/aboutus2.jpg') }}" alt="WhiteHat Events">
-                </div>
-                <div class="about-bw__image about-bw__image--secondary">
-                    <img src="{{ asset('assets/images/aboutus1.png') }}" alt="WhiteHat Photography">
-                </div>
-            </div>
-            <div class="about-bw__content reveal reveal-delay-2">
-                <span class="section-eyebrow">Welcome To WhiteHat</span>
-                <h2 class="section-title">We create strategies and ideas that turn every problem into an opportunity.</h2>
+        <div class="about-bw__centered-content reveal">
+            <span class="section-eyebrow">Welcome To WhiteHat</span>
+            <h2 class="section-title">We create strategies and ideas that turn every problem into an opportunity.</h2>
+            <div class="about-bw__text">
                 <p>White Hat Event & Photography has offered solutions that are specially crafted to meet the unique needs of each and every customer. We make care to comprehend the company as if it were our own.</p>
                 <p>We ensure that we have a workable solution that is not just business-centric but also compliant with community standards through data-driven analysis and research.</p>
-                <a href="{{ route('about') }}" class="btn-bw btn-bw--primary mt-3">
-                    Know more about us
-                    <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                </a>
             </div>
+            <a href="{{ route('about') }}" class="btn-bw btn-bw--primary mt-3">
+                Know more about us
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
         </div>
     </div>
 </section>

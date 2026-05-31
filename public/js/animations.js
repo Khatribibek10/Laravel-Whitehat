@@ -1,11 +1,11 @@
 /* Animation Scripts for WhiteHat Website */
 
-/* Intersection Observer for Scroll Reveals */
+/* === Scroll Reveal with Intersection Observer === */
 document.addEventListener('DOMContentLoaded', function() {
-    const revealElements = document.querySelectorAll('.reveal');
+    var revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
     
     if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(function(entries) {
+        var observer = new IntersectionObserver(function(entries) {
             entries.forEach(function(entry) {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('active');
@@ -27,21 +27,43 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* Text Slide Up with Intersection Observer */
+/* === Stagger Children Reveal === */
 document.addEventListener('DOMContentLoaded', function() {
-    const textElements = document.querySelectorAll('.text-slide-up');
+    var staggerContainers = document.querySelectorAll('.stagger-children');
     
-    if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(function(entries) {
+    if ('IntersectionObserver' in window && staggerContainers.length > 0) {
+        var observer = new IntersectionObserver(function(entries) {
             entries.forEach(function(entry) {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('active');
                     observer.unobserve(entry.target);
                 }
             });
-        }, {
-            threshold: 0.2
+        }, { threshold: 0.15 });
+        
+        staggerContainers.forEach(function(el) {
+            observer.observe(el);
         });
+    } else {
+        staggerContainers.forEach(function(el) {
+            el.classList.add('active');
+        });
+    }
+});
+
+/* === Text Slide Up === */
+document.addEventListener('DOMContentLoaded', function() {
+    var textElements = document.querySelectorAll('.text-slide-up');
+    
+    if ('IntersectionObserver' in window && textElements.length > 0) {
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
         
         textElements.forEach(function(el) {
             observer.observe(el);
@@ -53,7 +75,25 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-/* Smooth Scroll for Anchor Links */
+/* === Image Fade-in on Load === */
+document.addEventListener('DOMContentLoaded', function() {
+    var images = document.querySelectorAll('.img-fade-in');
+    
+    images.forEach(function(img) {
+        if (img.complete) {
+            img.classList.add('loaded');
+        } else {
+            img.addEventListener('load', function() {
+                img.classList.add('loaded');
+            });
+            img.addEventListener('error', function() {
+                img.classList.add('loaded');
+            });
+        }
+    });
+});
+
+/* === Smooth Scroll for Anchor Links === */
 document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
         anchor.addEventListener('click', function(e) {
@@ -72,7 +112,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-/* Counter Animation for Stats */
+/* === Counter Animation for Stats === */
 document.addEventListener('DOMContentLoaded', function() {
     var counters = document.querySelectorAll('.stats-bw__number.counter');
     if (counters.length === 0) return;
@@ -115,9 +155,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     observer.unobserve(entry.target);
                 }
             });
-        }, {
-            threshold: 0.3
-        });
+        }, { threshold: 0.3 });
         
         observer.observe(counters[0]);
     }

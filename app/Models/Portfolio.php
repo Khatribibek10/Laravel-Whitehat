@@ -25,9 +25,14 @@ class Portfolio extends Model
         return $this->hasMany(Project::class, 'portfolio_id');
     }
 
+    public function publishedProjects(): HasMany
+    {
+        return $this->hasMany(Project::class, 'portfolio_id')->where('project_status', 'published');
+    }
+
     protected static function generateUniqueSlug(string $value, ?int $ignoreId = null): string
     {
-        $slug = Str::slug($value) ?: 'project';
+        $slug = Str::slug($value) ?: 'portfolio';
         $originalSlug = $slug;
         $counter = 2;
 

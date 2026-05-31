@@ -1,5 +1,7 @@
 @php
-    $marqueePortfolios = collect($portfolios ?? [])->filter(fn ($portfolio) => filled($portfolio->portfolio_logo))->values();
+    $marqueePortfolios = collect($portfolios ?? [])
+        ->filter(fn ($portfolio) => filled($portfolio->portfolio_logo) && ($portfolio->projects_count ?? 0) > 0)
+        ->values();
 @endphp
 
 <section class="sponsors-bw">

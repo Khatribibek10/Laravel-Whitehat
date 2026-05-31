@@ -13,7 +13,9 @@ class HomeController extends Controller
 {
     public function index()
     {
-        $portfolios = Portfolio::withCount('projects')->latest()->take(6)->get();
+        $portfolios = Portfolio::withCount(['projects' => function ($query) {
+            $query->where('project_status', 'published');
+        }])->latest()->take(6)->get();
         $team_members = TeamMember::take(3)->get();
         $client_testinomials = ClientTestinomial::all();
         $total_team = TeamMember::count();
@@ -75,6 +77,7 @@ class HomeController extends Controller
         }
 
         $projects = Project::with('portfolio')
+            ->where('project_status', 'published')
             ->orderBy('sort_order')
             ->orderByDesc('created_at')
             ->get();
@@ -90,6 +93,7 @@ class HomeController extends Controller
 
         $portfolio->load([
             'projects' => fn ($query) => $query
+                ->where('project_status', 'published')
                 ->orderBy('sort_order')
                 ->orderByDesc('created_at'),
         ]);
@@ -103,6 +107,10 @@ class HomeController extends Controller
     {
         if (! session('access_token')) {
             return redirect()->route('google.login');
+        }
+
+        if ($project->project_status !== 'published') {
+            abort(404);
         }
 
         return view('singleProject', compact('project'))->with('pageTitle', $project->project_title);
